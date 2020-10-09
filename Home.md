@@ -2,7 +2,7 @@
 * **[Synapse](https://github.com/SynapseSL/Synapse/wiki/Synapse)**
 * **[Features](https://github.com/SynapseSL/Synapse/wiki/Features)**
 * **[Changelog](https://github.com/SynapseSL/Synapse/wiki/Changelog)**
-* **[Public Plugins]()**
+* **[Public Plugins](https://github.com/topics/scpsl-synapse)**
 * **[Resources](https://github.com/SynapseSL/Synapse/wiki/Resources)**
 
 # Hosting Guides
