@@ -1,30 +1,33 @@
 # General Information
-* **[Why Synapse?]()**
-* **[Features]()**
-* **[Changelog]()**
+* **[Synapse](https://github.com/SynapseSL/Synapse/wiki/Synapse)**
+* **[Features](https://github.com/SynapseSL/Synapse/wiki/Features)**
+* **[Changelog](https://github.com/SynapseSL/Synapse/wiki/Changelog)**
 * **[Public Plugins]()**
 * **[Resources](https://github.com/SynapseSL/Synapse/wiki/Resources)**
 
 # Hosting Guides
-* **[Setup]()**
-* **[Configs]()**
-* **[Shared Configs]()**
-* **[Commands]()**
-* **[Permissions]()**
-* **[KeyBind System]()**
+* **Setup**
+    * **[Windows](https://github.com/SynapseSL/Synapse/wiki/Windows-Setup)**
+    * **[Linux](https://github.com/SynapseSL/Synapse/wiki/Linux-Setup)**
+* **[Configs](https://github.com/SynapseSL/Synapse/wiki/Config-Setup)**
+* **[Shared Configs](https://github.com/SynapseSL/Synapse/wiki/Shared-Configs-Setup)**
+* **[Commands](https://github.com/SynapseSL/Synapse/wiki/Command-List)**
+* **[Permissions](https://github.com/SynapseSL/Synapse/wiki/Permission-Setup)**
+* **[KeyBind System](https://github.com/SynapseSL/Synapse/wiki/KeyBind-System)**
 
 # Developer Guides
-* **[First Steps]()**
-* **[Server]()**
-* **[Events]()**
-* **[Configs/Transltions]()**
-* **[MapPoint]()**
-* **[CustomRoles]()**
-* **[Wrappers]()**
-* **[Player]()**
-* **[Commands]()**
-* **[Database]()**
-* **[Permissions]()**
-* None Synapse Related Stuff
-    * **[Harmony]()**
-    * **[Components]()**
+* **[First Steps](https://github.com/SynapseSL/Synapse/wiki/First-Plugin)**
+* **[Server](https://github.com/SynapseSL/Synapse/wiki/Server-Object)**
+* **[Events](https://github.com/SynapseSL/Synapse/wiki/Events)**
+* **[Configs/Transltions](https://github.com/SynapseSL/Synapse/wiki/Configs)**
+* **[MapPoint](https://github.com/SynapseSL/Synapse/wiki/MapPoint)**
+* **[CustomRoles](https://github.com/SynapseSL/Synapse/wiki/CustomRoles)**
+* **[Wrappers](https://github.com/SynapseSL/Synapse/wiki/Wrappers)**
+* **[Player](https://github.com/SynapseSL/Synapse/wiki/Player)**
+* **[Commands](https://github.com/SynapseSL/Synapse/wiki/Commands)**
+* **[Database](https://github.com/SynapseSL/Synapse/wiki/Database)**
+* **[Permissions](https://github.com/SynapseSL/Synapse/wiki/Permission)**
+* **None Synapse Related Stuff**
+    * **[Harmony](https://github.com/SynapseSL/Synapse/wiki/Harmony)**
+    * **[MEC](https://github.com/SynapseSL/Synapse/wiki/MEC)**
+    * **[Components](https://github.com/SynapseSL/Synapse/wiki/Components)**
