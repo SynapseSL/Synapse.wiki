@@ -4,6 +4,7 @@
 * **[Changelog](https://github.com/SynapseSL/Synapse/wiki/Changelog)**
 * **[Public Plugins](https://github.com/topics/scpsl-synapse)**
 * **[Resources](https://github.com/SynapseSL/Synapse/wiki/Resources)**
+* **[Patcher](https://github.com/SynapseSL/Synapse/wiki/Patcher)**
 
 # Hosting Guides
 * **Setup**
