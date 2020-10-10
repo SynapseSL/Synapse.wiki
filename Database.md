@@ -19,7 +19,9 @@ public class PlayerDbo : IDatabaseEntity
     public int GetId() => Id;
 }
 ```
-As you see, you just have to include an **Id-Int-Field** and every other field will be managed by your plugin. After you have created you POCO you'd have to create a Repository, which is just a class extending the parameterized class **Repository**, for your entity like that:
+As you see, you just have to include an **Id-Int-Field** and every other field will be managed by your plugin.
+### Creating a Repository
+After you have created you POCO you'd have to create a Repository, which is just a class extending the parameterized class **Repository**, for your entity like that:
 ```csharp
 public class PlayerRepository : Repository<PlayerDbo>
 {
@@ -59,3 +61,14 @@ void example()
     Repository.Delete(Player);
 }
 ```
+
+### Object Mapping / Type Conversion
+LiteDB will map all common C#-DataTypes to the corresponding type in BSON. It comes with a few standard converters, where objects will be further serialized and deserialized: 
+* `Int16, UInt16, Byte, SByte`:  Int32
+* `UInt32, UInt64`:  Int64
+* `Single`:  Double
+* `Char, Enum`:  String
+* `IList<T>`:  Array
+* `T[]`:  Array
+* `IDictionary<K,T>`:  Document
+* `Any other .NET type`:  Document
