@@ -1,7 +1,7 @@
 *Here are some useful Resources that you sometimes will need for developing or configuring a plugin!*
-* [Roles](https://github.com/moelrobi/Synapse/wiki/Resources#roles)
-* [Teams](https://github.com/moelrobi/Synapse/wiki/Resources#teams)
-* [Items](https://github.com/moelrobi/Synapse/wiki/Resources#items)
+* [Roles](https://github.com/SynapseSL/Synapse/wiki/Resources#roles)
+* [Teams](https://github.com/SynapseSL/Synapse/wiki/Resources#teams)
+* [Items](https://github.com/SynapseSL/Synapse/wiki/Resources#items)
 * [Vanilla Commands](https://github.com/SynapseSL/Synapse/wiki/Resources#vanilla-commands)
 
 # Roles
@@ -76,6 +76,39 @@
 | 33  | Adrenaline                 | Medical    | 2   |
 | 34  | Painkillers                | Medical    | 2   |
 | 35  | Coin                       | NoCategory | 0   |
+
+# PlayerPermissions
+| Permission ulong | Role Name |
+| :--------------: | :-------: |
+| 1 | KickingAndShortTermBanning |
+| 2 | BanningUpToDay |
+| 4 | LongTermBanning |
+| 8 | ForceclassSelf |
+| 16 | ForceclassToSpectator |
+| 32 | ForceclassWithoutRestrictions |
+| 64 | GivingItems |
+| 128 | WarheadEvents |
+| 256 | RespawnEvents |
+| 512 | RoundEvents |
+| 1024 | SetGroup |
+| 2048 | GameplayData |
+| 4096 | Overwatch |
+| 8192 | FacilityManagement |
+| 16384 | PlayersManagement |
+| 32768 | PermissionsManagement |
+| 65536 | ServerConsoleCommands |
+| 121072 | ViewHiddenBadges |
+| 262144 | ServerConfigs |
+| 524288 | Broadcasting |
+| 1048576 | PlayerSensitiveDataAccess |
+| 2097152 | Noclip |
+| 4194304 | AFKImmunity |
+| 8388608 | AdminChat |
+| 16777216 | ViewHiddenGlobalBadges |
+| 33554432 | Announcer |
+| 67108864 | Effects |
+| 134217728 | FriendlyFireDetectorImmunity |
+| 268435456 | FriendlyFireDetectorTempDisable |
 
 # Vanilla Commands
 Here are all Vanilla RemoteAdmin Commands which are not implemented in the graphical RemoteAdmin
