@@ -11,10 +11,10 @@
     * **[Windows](https://github.com/SynapseSL/Synapse/wiki/Windows-Setup)**
     * **[Linux](https://github.com/SynapseSL/Synapse/wiki/Linux-Setup)**
 * **[Configs](https://github.com/SynapseSL/Synapse/wiki/Config-Setup)**
-* **[Shared Configs](https://github.com/SynapseSL/Synapse/wiki/Shared-Configs-Setup)**
 * **[Commands](https://github.com/SynapseSL/Synapse/wiki/Command-List)**
 * **[Permissions](https://github.com/SynapseSL/Synapse/wiki/Permission-Setup)**
 * **[Plugins](https://github.com/SynapseSL/Synapse/wiki/Plugins)**
+* **[Shared Configs/Plugins](https://github.com/SynapseSL/Synapse/wiki/Shared-Setup)**
 * **[KeyBind System](https://github.com/SynapseSL/Synapse/wiki/KeyBind-System)**
 
 # Developer Guides
