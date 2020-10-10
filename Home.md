@@ -14,6 +14,7 @@
 * **[Shared Configs](https://github.com/SynapseSL/Synapse/wiki/Shared-Configs-Setup)**
 * **[Commands](https://github.com/SynapseSL/Synapse/wiki/Command-List)**
 * **[Permissions](https://github.com/SynapseSL/Synapse/wiki/Permission-Setup)**
+* **[Plugins](https://github.com/SynapseSL/Synapse/wiki/Plugins)**
 * **[KeyBind System](https://github.com/SynapseSL/Synapse/wiki/KeyBind-System)**
 
 # Developer Guides
