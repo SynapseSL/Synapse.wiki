@@ -2,6 +2,7 @@
 * [Roles](https://github.com/SynapseSL/Synapse/wiki/Resources#roles)
 * [Teams](https://github.com/SynapseSL/Synapse/wiki/Resources#teams)
 * [Items](https://github.com/SynapseSL/Synapse/wiki/Resources#items)
+* [PlayerPermissions](https://github.com/SynapseSL/Synapse/wiki/Resources#playerpermissions)
 * [Vanilla Commands](https://github.com/SynapseSL/Synapse/wiki/Resources#vanilla-commands)
 
 # Roles
