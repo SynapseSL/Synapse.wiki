@@ -79,7 +79,7 @@
 | 35  | Coin                       | NoCategory | 0   |
 
 # PlayerPermissions
-| Permission ulong | Role Name |
+| Permission ulong | Permission Name |
 | :--------------: | :-------: |
 | 1 | KickingAndShortTermBanning |
 | 2 | BanningUpToDay |
