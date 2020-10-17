@@ -56,7 +56,7 @@ permissions:
 ```
 
 ## Vanilla Permissions
-Maybe you have noticed that you have no vanilla permission (except you use the wildcard), which you can change by adding the permission ```vamilla.*``` for all vanilla permissions or ```vanilla.permissionname```.(The Names of the permissions can you find [here](https://github.com/SynapseSL/Synapse/wiki/Resources#playerpermissions))
+Maybe you have noticed that you have no vanilla permission (except you use the wildcard), which you can change by adding the permission ```vanilla.*``` for all vanilla permissions or ```vanilla.permissionname```.(The Names of the permissions can you find [here](https://github.com/SynapseSL/Synapse/wiki/Resources#playerpermissions))
 
 Example:
 ```yaml
