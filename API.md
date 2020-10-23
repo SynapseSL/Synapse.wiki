@@ -2,7 +2,7 @@
 The SynapseController is the main Object which contains almost the entire Synapse Api.
 
 It Contains 3 static Objects:
-* [Server]()
+* [Server](https://github.com/SynapseSL/Synapse/wiki/API#server)
 * [PluginLoader]()
 * [CommandHandlers]()
 
@@ -14,14 +14,14 @@ This Object contains the API to interact with many Features of Scp:SL.
 You can get it with `SynapseController.Server` or with `Server.Get`(the second is the same so it is just a shortcut)
 
 The Fileds it contains
-* [Logger]()
-* [Map]()
-* [Files]()
+* [Logger](https://github.com/SynapseSL/Synapse/wiki/API#logger)
+* [Map](https://github.com/SynapseSL/Synapse/wiki/API#map)
+* [Files](https://github.com/SynapseSL/Synapse/wiki/API#filelocations)
 * [Events](https://github.com/SynapseSL/Synapse/wiki/Events)
 * [RoleManager](https://github.com/SynapseSL/Synapse/wiki/CustomRoles)
 * [ItemManager](https://github.com/SynapseSL/Synapse/wiki/Items)
-* [Configs]()
-* [PermissionHandler]()
+* [Configs](https://github.com/SynapseSL/Synapse/wiki/API#confighandler)
+* [PermissionHandler](permissionhandler)
 * Host => The Player Object of the Server
 * Port => The Port the Server is running on
 * Name => The ServerName
@@ -56,24 +56,24 @@ Namespace: Synapse.Api
 You can get it with `SynapseController.Server.Map` or `Map.Get`(the second is the same so it is just a shortcut)
 
 This Object contains the fields:
-* [Nuke]()
-* [Round]()
-* [Decontamination]()
-* [Scp914]()
-* Teslas => A List of all [Tesla]() objects on the Server
-* Elevators => A List of all [Elevator]() objects on the Server
-* Doors => A List of all [Door]() objects on the Server
-* Rooms => A List of all [Room]() objects on the Server
-* Generators => A List of all [Generator]() objects on the Server
-* WorkStations  => A List of all [WorkStation]() objects on the Server
-* Ragdolls => A List of all [Ragdoll]() objects on the Server
+* [Nuke](https://github.com/SynapseSL/Synapse/wiki/API#nuke)
+* [Round](https://github.com/SynapseSL/Synapse/wiki/API#round)
+* [Decontamination](https://github.com/SynapseSL/Synapse/wiki/API#decontamination)
+* [Scp914](https://github.com/SynapseSL/Synapse/wiki/API#scp914)
+* Teslas => A List of all [Tesla](https://github.com/SynapseSL/Synapse/wiki/API#tesla) objects on the Server
+* Elevators => A List of all [Elevator](https://github.com/SynapseSL/Synapse/wiki/API#elevator) objects on the Server
+* Doors => A List of all [Door](https://github.com/SynapseSL/Synapse/wiki/API#door) objects on the Server
+* Rooms => A List of all [Room](https://github.com/SynapseSL/Synapse/wiki/API#room) objects on the Server
+* Generators => A List of all [Generator](https://github.com/SynapseSL/Synapse/wiki/API#generator) objects on the Server
+* WorkStations  => A List of all [WorkStation](https://github.com/SynapseSL/Synapse/wiki/API#workstation) objects on the Server
+* Ragdolls => A List of all [Ragdoll](https://github.com/SynapseSL/Synapse/wiki/API#ragdoll) objects on the Server
 * Items => A List of all [SynapseItem](https://github.com/SynapseSL/Synapse/wiki/Items) objects on the Server.
 * IntercomText => The text which will be displayed in the intercom
 * Seed => The current Map Seed
 
 This Methods contains it:
-* CreateDummy() => Creates a [Dummy]() object
-* CreateWorkStation() => Creates a [Workstation]() object
+* CreateDummy() => Creates a [Dummy](https://github.com/SynapseSL/Synapse/wiki/API#dummy) object
+* CreateWorkStation() => Creates a [Workstation](https://github.com/SynapseSL/Synapse/wiki/API#workstation) object
 * SendBroadcast() => Sends to all Players a Broadcast
 
 # Nuke
