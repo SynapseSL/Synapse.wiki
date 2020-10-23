@@ -1,0 +1,38 @@
+## Dependencies
+In Order to start creating Plugins for Synapse you have to install the SynapseSL Nuget. You can install it (in Visual Studio) by clicking on `Project -> Manage NuGet Packages -> Browse -> Type in the search : SynapseSL -> Install`.
+
+# The First Line of Code
+Now that Synapse is installed in your project we can start with developing a Plugin!
+
+In order to do this you must add `using Synapse.Api.Plugin` at the top of your PluginClass which inherit from Synapse.Api.Plugin.AbstractPlugin and contains the `override void Load()` method.The Next step is that we add the Attribute `Synapse.Api.Plugin.PluginDetails` to the Head of the PluginClass.
+
+Doing that should resolve in a Plugin that is looking like this:
+```csharp
+using Synapse.Api;
+using Synapse.Api.Plugin;
+
+namespace FirstPlugin
+{
+    [PluginInformation(
+        Name = "FirstPlugin",
+        Author = "Dimenzio",
+        Description = "My First Awesome Plugin",
+        LoadPriority = int.MinValue,
+        SynapseMajor = 2,
+        SynapseMinor = 0,
+        SynapsePatch = 0,
+        Version = "v.1.0.0"
+        )]
+    public class PluginClass : AbstractPlugin
+    {
+        public override void Load()
+        {
+            Logger.Get.Info("Hello World");
+        }
+    }
+}
+```
+
+The Method `Load` will be called by Synapse when your plugin gets loaded.(You can add an `Logger.Get.Info("Hello World");` to send a Hello World in the Server Console)
+
+Next-Step is to look into the [Events](https://github.com/SynapseSL/Synapse/wiki/Events)
