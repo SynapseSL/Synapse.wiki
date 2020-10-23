@@ -14,14 +14,14 @@ using Synapse.Api.Plugin;
 namespace FirstPlugin
 {
     [PluginInformation(
-        Name = "FirstPlugin",
-        Author = "Dimenzio",
-        Description = "My First Awesome Plugin",
-        LoadPriority = int.MinValue,
-        SynapseMajor = 2,
+        Name = "FirstPlugin", //The Name of Your Plugin
+        Author = "Dimenzio", // Your Name
+        Description = "My First Awesome Plugin", // A Description for your Plugin
+        LoadPriority = int.MinValue, //When your Plugin should get loaded (use int.MinValue if you don't know how to use)
+        SynapseMajor = 2, //The Version for which this Plugin was created for (SynapseMajor.SynapseMinor.SynapsePatch => 2.0.0)
         SynapseMinor = 0,
         SynapsePatch = 0,
-        Version = "v.1.0.0"
+        Version = "v.1.0.0" //The Current Version of your Plugin
         )]
     public class PluginClass : AbstractPlugin
     {
