@@ -28,6 +28,7 @@
 * **[Commands](https://github.com/SynapseSL/Synapse/wiki/Commands)**
 * **[Database](https://github.com/SynapseSL/Synapse/wiki/Database)**
 * **[Permissions](https://github.com/SynapseSL/Synapse/wiki/Permission)**
+* **[MetaAttributes](https://github.com/SynapseSL/Synapse/wiki/Meta)**
 * **None Synapse Related Stuff**
     * **[Harmony](https://github.com/SynapseSL/Synapse/wiki/Harmony)**
     * **[MEC](https://github.com/SynapseSL/Synapse/wiki/MEC)**
