@@ -3,8 +3,8 @@ The SynapseController is the main Object which contains almost the entire Synaps
 
 It Contains 3 static Objects:
 * [Server](https://github.com/SynapseSL/Synapse/wiki/API#server)
-* [PluginLoader]()
-* [CommandHandlers]()
+* [PluginLoader](https://github.com/SynapseSL/Synapse/wiki/API#pluginloader)
+* [CommandHandlers](https://github.com/SynapseSL/Synapse/wiki/API#handlers)
 
 # Server
 Namespace: Synapse
@@ -109,3 +109,25 @@ This Methods contains it:
 # ConfigHandler
 
 # PermissionHandler
+
+# PluginLoader
+Namespace: Synapse.Api.Plugin
+
+You can get it with `SynapseController.PluginLoader`.
+
+It has many methods and field which can only accesed by Snypase.
+
+Fields:
+* Plugins => Gives you a List of PluginInformation about Plugins that are installed
+
+# Handlers
+Namespace; Synapse.Command
+
+You can get it with `SynapseController.CommandHandlers`.
+
+Fields:
+* RemoteAdminHandler => [CommandHandler](https://github.com/SynapseSL/Synapse/wiki/API#commandhandler) object for the remote admin console.
+* ClientCommandHandler => [CommandHandler](https://github.com/SynapseSL/Synapse/wiki/API#commandhandler) object for the client console.
+* ServerConsoleHandler => [CommandHandler](https://github.com/SynapseSL/Synapse/wiki/API#commandhandler) object for the server console.
+
+# CommandHandler
