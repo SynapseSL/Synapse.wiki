@@ -2,9 +2,9 @@
 Synapse has an own Permission System which override the permission System of SCP:SL which means you have to setup the permission in order to have acces to the RemoteAdmin.
 
 ## permission.syml 
-Everything will be defined in the permission.syml which will be created by Synapse on the first time the Server start in `~/Synapse/configs/server-{serverport}`. By default the Server Section and an example Owner group will be generated
+Everything will be defined in the permission.syml which will be created by Synapse on the first time the Server start in `~/Synapse/configs/server-{serverport}`. By default the Server Section, an example Owner and User group will be generated
 ```yaml
-::Server::
+[Server]
 {
 # If Enabled the GlobalBanTeam gets their global Permissions
 globalBanTeamAccess: true
@@ -14,7 +14,7 @@ managerAccess: true
 staffAccess: true
 }
 
-::Owner::
+[Owner]
 {
 # If Enabled this Group will be assigned to all players,which are in no other Group
 default: false
@@ -40,6 +40,23 @@ permissions:
 # The UserID´s of the Players in the Group
 members:
 - 0000000@steam
+}
+
+[User]
+{
+default: true
+northwood: false
+remoteAdmin: false
+badge: NONE
+color: NONE
+cover: false
+hidden: false
+kickPower: 0
+requiredKickPower: 1
+permissions:
+- synapse.command.help
+- synapse.command.plugins
+members:
 }
 ```
 
