@@ -18,7 +18,7 @@
 
 # Developer Guides
 * **[First Steps](https://github.com/SynapseSL/Synapse/wiki/First-Plugin)**
-* **[Server](https://github.com/SynapseSL/Synapse/wiki/Server-Object)**
+* **[API](https://github.com/SynapseSL/Synapse/wiki/API)**
 * **[Events](https://github.com/SynapseSL/Synapse/wiki/Events)**
 * **[Configs/Transltions](https://github.com/SynapseSL/Synapse/wiki/Configs)**
 * **[MapPoint](https://github.com/SynapseSL/Synapse/wiki/MapPoint)**
