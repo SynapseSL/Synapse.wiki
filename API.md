@@ -13,7 +13,7 @@ This Object contains the API to interact with many Features of Scp:SL.
 
 You can get it with `SynapseController.Server` or with `Server.Get`(the second is the same so it is just a shortcut)
 
-The Fileds it contains
+The fields it contains
 * [Logger](https://github.com/SynapseSL/Synapse/wiki/API#logger)
 * [Map](https://github.com/SynapseSL/Synapse/wiki/API#map)
 * [Files](https://github.com/SynapseSL/Synapse/wiki/API#filelocations)
@@ -32,9 +32,9 @@ The Fileds it contains
 
 The Methods it contains
 * Reload() => Reloads all Synapse Features
-* GetObjectsOf<TObject>() => Gives you all Unity Objects of that type
-* GetObjectOf<TObject>() => Gives you the first Object of that type the Server can find
-* GetPlayers(Func<Player,bool> func) => Gives you a list of Players with special requirements(Example: GetPlayers(x => x.NickName == "Dimenzio") => Gives you all Players which name is Dimenzio)
+* `GetObjectsOf<TObject>`() => Gives you all Unity Objects of that type
+* `GetObjectOf<TObject>`() => Gives you the first Object of that type the Server can find
+* GetPlayers(Func<Player,bool>) => Gives you a list of Players with special requirements(Example: GetPlayers(x => x.NickName == "Dimenzio") => Gives you all Players which name is Dimenzio)
 * GetPlayer(string) => Gives you the Player with that userid/playerid/nickname
 * GetPlayer(int playerid) => Gives you the Player with that playerid
 
