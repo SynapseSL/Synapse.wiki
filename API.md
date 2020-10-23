@@ -21,7 +21,7 @@ The Fileds it contains
 * [RoleManager](https://github.com/SynapseSL/Synapse/wiki/CustomRoles)
 * [ItemManager](https://github.com/SynapseSL/Synapse/wiki/Items)
 * [Configs](https://github.com/SynapseSL/Synapse/wiki/API#confighandler)
-* [PermissionHandler](permissionhandler)
+* [PermissionHandler](https://github.com/SynapseSL/Synapse/wiki/API#permissionhandler)
 * Host => The Player Object of the Server
 * Port => The Port the Server is running on
 * Name => The ServerName
