@@ -24,7 +24,6 @@
 * **[MapPoint](https://github.com/SynapseSL/Synapse/wiki/MapPoint)**
 * **[Items](https://github.com/SynapseSL/Synapse/wiki/Items)**
 * **[CustomRoles](https://github.com/SynapseSL/Synapse/wiki/CustomRoles)**
-* **[Wrappers](https://github.com/SynapseSL/Synapse/wiki/Wrappers)**
 * **[Player](https://github.com/SynapseSL/Synapse/wiki/Player)**
 * **[Commands](https://github.com/SynapseSL/Synapse/wiki/Commands)**
 * **[Database](https://github.com/SynapseSL/Synapse/wiki/Database)**
