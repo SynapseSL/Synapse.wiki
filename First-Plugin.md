@@ -29,10 +29,17 @@ namespace FirstPlugin
         {
             Logger.Get.Info("Hello World");
         }
+
+        //This Method is completely Optional and don't need to be even in the code but it is called when Synapse reloads all Configs
+        public override void ReloadConfigs()
+        {
+        }
     }
 }
 ```
 
 The Method `Load` will be called by Synapse when your plugin gets loaded.(You can add an `Logger.Get.Info("Hello World");` to send a Hello World in the Server Console)
+
+(Additional Informations for more advanced Developers: the Plugin Class also has the fields Information(gives you your own Plugininformation) and PluginDirectory(gives you a Directory in which you can create your own files).
 
 Next-Step is to look into the [Events](https://github.com/SynapseSL/Synapse/wiki/Events)
