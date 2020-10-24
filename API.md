@@ -75,6 +75,9 @@ This Methods contains it:
 * CreateDummy() => Creates a [Dummy](https://github.com/SynapseSL/Synapse/wiki/API#dummy) object
 * CreateWorkStation() => Creates a [Workstation](https://github.com/SynapseSL/Synapse/wiki/API#workstation) object
 * SendBroadcast() => Sends to all Players a Broadcast
+* AnnounceScpDeath() => Announces the Death of an scp
+* Cassie() => Sends an Cassie Message
+* GlitchedCassie() => Sends an glitchy Cassie message
 
 # Nuke
 
