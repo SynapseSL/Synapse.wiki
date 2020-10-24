@@ -80,15 +80,86 @@ This Methods contains it:
 * GlitchedCassie() => Sends an glitchy Cassie message
 
 # Nuke
+Namespace: Synapse.Api
+
+You can get it with `SynapseController.Server.Map.Nuke` or `Map.Get.Nuke`(the second is the same so it is just a shortcut)
+
+This fields contains it:
+* WarheadController => Vanilla Object for the AlphaWarheadController
+* [InsidePanel](https://github.com/SynapseSL/Synapse/wiki/API#nukeinsidepanel)
+* [OutsidePanel](https://github.com/SynapseSL/Synapse/wiki/API#)
+* CountdownTime => The Current Countdown of the Warhead
+* NukeKills => Amount of Players killed by the Nuke
+* Active => If the Nuke is currently active
+* Detonated => If the Nuke is already detonated
+* CanDetonate => If the Nuke can still detonate
+
+The methods it contains:
+* StartDetonation() => Stars the Detonation
+* CancelDetonation() => Cancel the Detonation
+* Detonate() => Detonated the Warhead
+* InstantPrepare() => Prepares the Nuke to detonate instant
+* Shake() => Shakes the screen of all Players
 
 # NukeInsidePanel
+Namespace: Synapse.Api(.Nuke)
+
+You can get it with `SynapseController.Server.Map.Nuke.InsidePanel` or `Map.Get.Nuke.InsidePanel`(the second is the same so it is just a shortcut)
+
+This Object should represent the AlphaWarhead Panel inside the Facility.
+
+The fields it contains:
+* Panel => The Vanilla object for the NukesitePanel
+* Enabled => The state of the activation of the panel
+* LeverStatus => The current status of the lever
+* Locked => If set to true the lever status cant be set
+* Lever => the transform of the Lever
 
 # NukeOutsidePanel
+Namespace: Synapse.Api(.Nuke)
+
+You can get it with `SynapseController.Server.Map.Nuke.OutsidePanel` or `Map.Get.Nuke.OutsidePanel`(the second is the same so it is just a shortcut)
+
+This Object should represent the AlphaWarhead Panel outside the Facility.
+
+The fields it contains:
+* Panel => The Vanilla object for the OutsidePanel
+* KeyCardEntered => If a Keycard is already entered and the Nuke can be activated
 
 # Round
+Namespace: Synapse.Api
+
+You can get it with `SynapseController.Server.Map.Round` or `Map.Get.Round`(the second is the same so it is just a shortcut)
+
+The Fields it contains:
+* CurrentRound => The current Round played since the server started
+* LobbyLock => get/set the lobbylock
+* RoundLock => get/set the roundlock
+* RoundLength => The timespan the round is already active
+* RoundIsActive => If the Round is active
+* RoundEnded => If the Round ended
+
+The Method it contains:
+* StartRound() => Starts the Round
+* EndRound() => Ends the Round
+* RestartRound() => Restarts the Round
+* DimScreens() => Make the Screens from all Players black
+* ShowRoundSummary() => Shows the RoundSummary
+* MtfRespawn() => Respawns a Mtf/Chaos
 
 # Decontamination
+Namespace: Synapse.Api
 
+You can get it with `SynapseController.Server.Map.Decontamination` or `Map.Get.Decontamination`(the second is the same so it is just a shortcut)
+
+The Fields it contains:
+* Controller => The Vanilla object which controls the decontamination 
+* DisableDecontamination => If the Decontamination should be disabled
+* IsDecontaminationInProgress => If the Decontamination is in Progress
+
+The Methods it contains:
+* InstantStart() => Starts the Decontamination
+ 
 # Scp914
 
 # Tesla
