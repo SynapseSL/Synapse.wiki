@@ -161,24 +161,142 @@ The Methods it contains:
 * InstantStart() => Starts the Decontamination
  
 # Scp914
+Namespace: Synapse.Api
+
+Currently a useless Object(Features will be added in the Future)
 
 # Tesla
+Namespace: Synapse.Api
+
+This object represents a tesla gate on the Map.
+
+The fields it contains:
+* GameObject => The Gameobject of the tesla gate
+* Position => The Position of the gate
+* SizeOfTrigger => The Radius in which it will get activated when a player is in it
+
+The methods it contains:
+* Trigger() => Activates the gate
+* InstantTrigger() => Activates the gate instant like Scp-079
 
 # Elevator
+Namespace: Synapse.Api
+
+This object represents a Lift on the Map.
+
+The fields it contains:
+* GameObject => The Gameobject of the lift
+* Position => The Position of the Elevator
+* Status => the current Status of the Elevator
+* Locked => the state of being locked
+* MaxDistance => the max distance of the Elevator
+
+The methods it contains:
+* Use() => Activates the Elevator
 
 # Door
+Namespace: Synapse.Api
+
+This object represents a Door on the Map.
+
+The fields it contains:
+* GameObject => The gameobject of the door
+* Name => The name of the door
+* Position => the Position of the door.
+* Open => The state of being open
+* Locked => The state of being locked
+* PermissionLevels => The Permissions required to open the door
 
 # Room
+Namespace: Synapse.Api
+
+The fields it contains:
+* GameObject => The gameobject of the room
+* Position => The position of the room
+* RoomName => The name of the room
+* Zone => The zone the room is
+* RoomType => The Roomtype of the Room
 
 # Generator
+Namespace: Synapse.Api
+
+The fields it contains:
+* GameObject => The gameobject of the generator
+* MainGenerator => If it is the MainGenerator
+* Name => The name of the Generator
+* Position => The position of the Generator
+* Open => The state of being open
+* Locked => The state of being locked
+* IsTabletConnected => The state of an tablet being connected
+* ConnectedTablet => The Item which is connected (can also be set to something different than a tablet by an Plugin)
+* RemainingPowerUp => The Remaining power
+* Room => The Room the Generator is in
+* TabletEjectionPoint => The Position where teh tablet should get ejected
 
 # WorkStation
+Namespace: Synapse.Api
+
+The fields it contains:
+* GameObject => The gameobject of the workstation
+* Name => The name of the bench
+* Position => The Position of the bench
+* Scale => The Scale of the Workbench
+* IsTabletConnected => The state of an tablet connected
+* ConnectedTablet => The Item which is connected (can also be set to something different than a tablet by an Plugin)
+* TabletOwner => The owner of the tablet in the workstation
 
 # Ragdoll
+Namespace: Synapse.Api
+
+The fields it contains:
+* Gameobject => The gameobject of the ragdoll
+* Name => The name of the Ragdoll
+* Position => The position of the Ragdoll
+* Scale => The Scale of the Ragdoll
+* Owner => The owner of the Ragdoll
+* AllowRecall => If Scp-049 can revive it
+
+The methods it contains:
+* Destroy() => Destroys the Ragdoll
 
 # Dummy
+Namespace: Synapse.Api
+
+An Object which creates a fake player which you can use for example as an Npc
+
+The fields it contains:
+* Role => The Role
+* Name => The nickname of the Dummy
+* Position => The Position of the Dummy
+* Scale => The Scale of the Dummy
+* HeldItem => The Item which the Dummy helds
+* BadgeName => The BadgeName of the Dummy
+* BadgeColor => The BadgeColor of the Dummy
+
+The methods it contains:
+* Despawns() => Despawns the Dummy
+* Spawn() => Spawns the Dummy
+* Destroy() => Destroys the dummy
 
 # FileLocations
+Namespae: Synapse
+
+The fields it contains:
+* SynapseDirectory => The Directory of Synapse
+* DatabaseDirectory => The Directory of the Database
+* MainPluginDirectory => The Main Directory of the Plugins
+* PluginDirectory => The Plugin Directory
+* SharedPluginDirectory => The shared Plugin Directory
+* MainConfigDirectory => The Main Config Directory
+* ConfigDirectory => The Config Directory
+* SharedConfigDirectory => The shared COnfig Directory
+* PermissionFile => The permission file
+* ConfigFile => The Config File
+
+The methods it contains:
+* Refresh() => Refresh all fields
+* GetTranslationFile() => Gives you the translation file
+* GetPluginDirectory => Gives you the Directory of an Plugin
 
 # ConfigHandler
 
