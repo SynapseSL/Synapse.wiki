@@ -26,7 +26,7 @@ The fields it contains
 * Port => The Port the Server is running on
 * Name => The ServerName
 * FF => FriendlyFire
-* Players => Gives you a List of all Players on the Server
+* Players => Gives you a List of all [Players](https://github.com/SynapseSL/Synapse/wiki/Player) on the Server
 * ServerConsole => Gives you the Server Console Object (Vanilla Objects not recommended to use)
 * GameConsole => Gives you the Game Console Object (Vanilla Objects not recommended to use)
 
@@ -243,7 +243,7 @@ The fields it contains:
 * Scale => The Scale of the Workbench
 * IsTabletConnected => The state of an tablet connected
 * ConnectedTablet => The Item which is connected (can also be set to something different than a tablet by an Plugin)
-* TabletOwner => The owner of the tablet in the workstation
+* TabletOwner => The [Player object](https://github.com/SynapseSL/Synapse/wiki/Player) of the tablet's owner in the workstation
 
 # Ragdoll
 Namespace: Synapse.Api
