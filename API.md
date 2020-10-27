@@ -299,15 +299,34 @@ The methods it contains:
 * GetPluginDirectory => Gives you the Directory of an Plugin
 
 # ConfigHandler
+Namespace: Synapse.Config
+
+This Object is used to interact with the config.syml. It's highly unlikely you will ever need this object (except for UpdateSection()) because Synapse Reloads you Config automatic(for more Informations read [here](https://github.com/SynapseSL/Synapse/wiki/Configs))
+
+The methods it conatins:
+* GetOrSetDefault<T>() => Gets the Cofig for the IConfigSection or create deafults if they not exists
+* GetOrSetDefault() => The same from above but don't need the Type(not recommended to use)
+* UpdateSection<T> => Writes the configs from the ConfigSection in the config.syml
+* Reload() => Reloads the config.syml
 
 # PermissionHandler
+Namespace: Synapse.Permission
+
+This Object is used to interact with the Permission System of Synapse
+
+The methods it contains:
+* Reload() => Reloads the entire Permission System
+* AddServerGroup() => Creates a new ServerGroup inside the permission.syml
+* GetServerGroup() => Gives you the ServerGroup with that name
+* GetPlayerGroup() => Gives you the ServerGroup of that Player
+* GetDefaultGroup() => Gives you the default ServerGroup which all Players without a group gets
+* GetNorthwoodGroup() => Gives you the Northwood Group which Northwood staffs without a group gets(can be null)
+* AddPlayerToGroup() => adds a Player to the members of a ServerGroup in the permission.syml
 
 # PluginLoader
 Namespace: Synapse.Api.Plugin
 
 You can get it with `SynapseController.PluginLoader`.
-
-It has many methods and field which can only accesed by Snypase.
 
 Fields:
 * Plugins => Gives you a List of PluginInformation about Plugins that are installed
@@ -323,3 +342,13 @@ Fields:
 * ServerConsoleHandler => [CommandHandler](https://github.com/SynapseSL/Synapse/wiki/API#commandhandler) object for the server console.
 
 # CommandHandler
+Namespace: Synapse.Command
+
+It is used to handle commands but it's recommended to read [this](https://github.com/SynapseSL/Synapse/wiki/Commands) if you want to create a Command
+
+The fields it contains:
+* Commands => A List of all Commands
+
+The methods it contains:
+* TryGetCommand() => Gives you the Command with that name/alias
+* RegisterCommand => Register the Command in the CommandHandler (use it only if you dont want to use [ISynapseCommand](https://github.com/SynapseSL/Synapse/wiki/Commands))
