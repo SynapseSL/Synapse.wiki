@@ -34,9 +34,9 @@ The Methods it contains
 * Reload() => Reloads all Synapse Features
 * `GetObjectsOf<TObject>`() => Gives you all Unity Objects of that type
 * `GetObjectOf<TObject>`() => Gives you the first Object of that type the Server can find
-* GetPlayers(Func<Player,bool>) => Gives you a list of Players with special requirements(Example: GetPlayers(x => x.NickName == "Dimenzio") => Gives you all Players which name is Dimenzio)
-* GetPlayer(string) => Gives you the Player with that userid/playerid/nickname
-* GetPlayer(int playerid) => Gives you the Player with that playerid
+* GetPlayers(Func<Player,bool>) => Gives you a list of [Players](https://github.com/SynapseSL/Synapse/wiki/Player) with special requirements(Example: GetPlayers(x => x.NickName == "Dimenzio") => Gives you all Players which name is Dimenzio)
+* GetPlayer(string) => Gives you the [Player](https://github.com/SynapseSL/Synapse/wiki/Player) with that userid/playerid/nickname
+* GetPlayer(int playerid) => Gives you the [Player](https://github.com/SynapseSL/Synapse/wiki/Player) with that playerid
 
 # Logger
 Namespace: Synapse.Api
