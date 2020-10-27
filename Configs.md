@@ -130,4 +130,4 @@ namespace FirstPlugin
 
 The Translation will be automatic be reloaded by Synapse so you don't have to worry needing to update this.
 
-# Own Config Files and .syml files
+# SYML File's
