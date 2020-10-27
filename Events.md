@@ -32,7 +32,7 @@ namespace FirstPlugin
         public override void Load()
         {
             Logger.Get.Info("Hello World");
-            SynapseController.Server.Events.Player.PlayerJoinEvent += OnJoin;
+            SynapseController.Server.Events.Player.PlayerLeaveEvent += OnLeave;
         }
 
         //This Method is completely Optional and don't need to be even in the code but it is called when Synapse reloads all Configs
@@ -40,9 +40,9 @@ namespace FirstPlugin
         {
         }
 
-        public void OnJoin(Synapse.Api.Events.SynapseEventArguments.PlayerJoinEventArgs ev)
+        public void OnLeave(Synapse.Api.Events.SynapseEventArguments.PlayerJoinEventArgs ev)
         {
-            ev.Player.SendBroadcast(5,"Welcome Player to my Server");
+            ev.Player.SendBroadcast(5,"A Player left the Server");
         }
     }
 }
