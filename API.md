@@ -19,7 +19,7 @@ The fields it contains
 * [Files](https://github.com/SynapseSL/Synapse/wiki/API#filelocations)
 * [Events](https://github.com/SynapseSL/Synapse/wiki/Events)
 * [RoleManager](https://github.com/SynapseSL/Synapse/wiki/CustomRoles)
-* [ItemManager](https://github.com/SynapseSL/Synapse/wiki/Items)
+* [ItemManager](https://github.com/SynapseSL/Synapse/wiki/API#itemmanager)
 * [Configs](https://github.com/SynapseSL/Synapse/wiki/API#confighandler)
 * [PermissionHandler](https://github.com/SynapseSL/Synapse/wiki/API#permissionhandler)
 * Host => The Player Object of the Server
@@ -297,6 +297,18 @@ The methods it contains:
 * Refresh() => Refresh all fields
 * GetTranslationFile() => Gives you the translation file
 * GetPluginDirectory => Gives you the Directory of an Plugin
+
+# ItemManager
+Namespace: Synapse.Api.Items
+
+You can get it with `SynapseController.Server.ItemManager` or `Server.Get.ItemManager`
+
+The Methods it contains:
+* GetBaseType(int id) => Gives you the ItemType on which the item with the id is based on
+* GetName(int id) => Gives you the Name of the Item with that id
+* GetInfo(int id) => Gives you the `CustomItemInformations` object with which the item with that id was registered
+* RegisterCustomItem() => Register a new Custom item (for more informations read [here](https://github.com/SynapseSL/Synapse/wiki/Items))
+* IsIDRegistered(int id) => Gives you a boolean back which is set to true if the Id exitst (also it gives a true by all Vanilla Item ids)
 
 # ConfigHandler
 Namespace: Synapse.Config
