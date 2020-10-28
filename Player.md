@@ -20,7 +20,7 @@ This object is used to interact with an Player and contains these things:
 * Jail => The [Jail object](https://github.com/SynapseSL/Synapse/wiki/Player#jail) of the Player
 * Scp106Controller => The [Scp106Controller](https://github.com/SynapseSL/Synapse/wiki/Player#scp106controller) of the Player
 * Scp079Controller => The [Scp079Controller](https://github.com/SynapseSL/Synapse/wiki/Player#scp079controller) of the Player
-* ActiveBroadcasts => The currently active [Broadcasts](https://github.com/SynapseSL/Synapse/wiki/Player#broadcast) of the Player in a [BroadcastList]() ordered how they get displayed
+* ActiveBroadcasts => The currently active [Broadcasts](https://github.com/SynapseSL/Synapse/wiki/Player#broadcast) of the Player in a [BroadcastList](https://github.com/SynapseSL/Synapse/wiki/Player#broadcastlist) ordered how they get displayed
 * Inventory => The [PlayerInventory](https://github.com/SynapseSL/Synapse/wiki/Player#playerinventory)
 * SendBroadcast() => Sends an [Broadcast](https://github.com/SynapseSL/Synapse/wiki/Player#broadcast) to the Player
 * CustomRole => The Current CustomRole of the Player (is null when the Player is no CustomRole)
@@ -107,5 +107,6 @@ The following things are VanillaObjects and are not recommended to use except yo
 # Scp106Controller
 # Scp079Controller
 # Broadcast
+# BroadcastList
 # PlayerInventory
 # SynapseGroup
