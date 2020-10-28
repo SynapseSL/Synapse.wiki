@@ -1,7 +1,7 @@
 # SynapseItem
 Namespace: Synapse.Api.Items
 
-This is an object which represents an Item (one on the Map or in the Inventory it can be both)
+This is an object which represents an Item (on the Map or in the Inventory it can be both)
 
 The fields it contains:
 * ID => The ItemId of the Item
