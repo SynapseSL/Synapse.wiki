@@ -60,8 +60,8 @@ var item = new SynapseItem(ItemType.GunLogicer,10,0,0,0);
 player.Inventory.AddItem(item);
 ```
 
-# How to create a new Item?
-In order to create a new Item you have to register it.
+# How to create a Custom Item?
+In order to create a Custom Item you have to register it first.
 
 You can do this through the ItemManager which you can get with `SynapseController.Server.ItemManager` or `Server.Get.ItemManager`.
 
