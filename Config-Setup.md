@@ -1,5 +1,5 @@
 # Config.syml
-The Config.syml will be created by Synapse the first time you start it.In it are all main Configs for Synapse and Plugins.You can easily change the values by editing the files.
+The Config.syml will be created by Synapse the first time you start it. In it are all main Configs for Synapse and Plugins. You can easily change the values by editing the files.
 
 Example Config:
 ```
@@ -21,4 +21,4 @@ scpTrigger096: false
 }
 ```
 
-The most config will also have a little Description above them which starts with a # (this also means you can write text in you config when it starts with a # each line) which you can remove in order to make the file length shorter.
+The most config will also have a little Description above them which starts with a # (this also means you can write text in your config when it starts with a # each line) which you can remove in order to make the file length shorter.
