@@ -135,6 +135,9 @@ The Fields it contains:
 * CurrentRound => The current Round played since the server started
 * LobbyLock => get/set the lobbylock
 * RoundLock => get/set the roundlock
+* EscapedDPersonnel => The Amount of D-Personnel's which escaped
+* EscapedScientist => The Amount of Scientist's which escaped
+* ScpKills => The Amount of Kills by Scp's
 * RoundLength => The timespan the round is already active
 * RoundIsActive => If the Round is active
 * RoundEnded => If the Round ended
@@ -144,7 +147,7 @@ The Method it contains:
 * EndRound() => Ends the Round
 * RestartRound() => Restarts the Round
 * DimScreens() => Make the Screens from all Players black
-* ShowRoundSummary() => Shows the RoundSummary
+* ShowRoundSummary() => Shows the winning screen
 * MtfRespawn() => Respawns a Mtf/Chaos
 
 # Decontamination
