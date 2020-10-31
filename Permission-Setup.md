@@ -1,8 +1,8 @@
 # Synapse Permission
-Synapse has an own Permission System which override the permission System of SCP:SL which means you have to setup the permission in order to have acces to the RemoteAdmin.
+Synapse has an own Permission System which override the permission System of SCP:SL which means you have to set up the permission in order to have access to the RemoteAdmin.
 
 ## permission.syml 
-Everything will be defined in the permission.syml which will be created by Synapse on the first time the Server start in `~/Synapse/configs/server-{serverport}`. By default the Server Section, an example Owner and User group will be generated
+Everything will be defined in the permission.syml which will be created by Synapse on the first time the Server start in `~/Synapse/configs/server-{serverport}`. By default, the Server Section, an example Owner and User group will be generated
 ```yaml
 [Server]
 {
@@ -60,10 +60,10 @@ members:
 }
 ```
 
-## Permission WildCard
-You can give a group all permissions by adding the Permission ```'*'```,```'*.*'```,```.*```.
+## Permission Wildcard
+You can give a group all permissions by adding the Permission ```'*'```,```.*```.
 
-If you want to adding all Permissions for a specific plugin you can do this with ```pluginname.*```.
+If you want to add all Permissions for a specific plugin you can do this with ```pluginname.*```.
 
 Example:
 ```yaml
@@ -83,4 +83,4 @@ permissions:
 ```
 
 ## Password authentication
-Synapse does **not** support password authentication and it is recommended to disable it on your Server in the Scp:Sl Configs to prevent bugs that may occure
+Synapse does **not** support password authentication and it is recommended to disable it on your Server in the SCP:SL Configs to prevent bugs that may occur
