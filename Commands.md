@@ -36,3 +36,5 @@ namespace CommandPlugin
     }
 }
 ```
+
+if this class is in the same .dll than an PluginClass (a class which inherit from IPlugin or AbstractPlugin) then will be the Command added by Synapse automatic
