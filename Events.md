@@ -42,7 +42,7 @@ namespace FirstPlugin
 
         public void OnLeave(Synapse.Api.Events.SynapseEventArguments.PlayerJoinEventArgs ev)
         {
-            ev.Player.SendBroadcast(5,"A Player left the Server");
+            Map.Get.SendBroadcast(5,"A Player left the Server");
         }
     }
 }
