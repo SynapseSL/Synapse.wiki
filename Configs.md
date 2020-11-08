@@ -1,8 +1,8 @@
 # Config.syml
-The `config.syml` is the main Config for all Plugins which you can easily use in your Plugin.
+The `config.syml` is the file which Synapse stores all plugin information, even yours.
 
 First of all create a Class which inherit from `AbstractConfigSection` or `IConfigSection` and add all fields in it which you need for your Config.
-Then if you want to explain the Config in the `config.syml` add the attribute Description to the fields.
+Then if you want to explain a certian config inside the `config.syml`, add the attribute `Description` to the fields.
 
 Example:
 ```csharp
@@ -18,7 +18,7 @@ namespace FirstPlugin
 }
 ```
 
-After this add a field to your PluginClass with this class and give it the Attribute `Synapse.Api.Plugin.Config` (optionally you can give the Section a name by adding section = "MySectionName")
+After this add a field to your plugin class and give it the Attribute `Synapse.Api.Plugin.Config` (optionally you can give the Section a name by adding `section = "MySectionName"`)
 
 Example:
 ```csharp
@@ -39,7 +39,7 @@ namespace FirstPlugin
         )]
     public class PluginClass : AbstractPlugin
     {
-        [Synapse.Api.Config(section = "FirstPlugin")]
+        [Synapse.Api.Plugin.Config(section = "FirstPlugin")]
         public static MyPluginConfiguration Config; //It doesn't have to be static but it made it easier to access
 
         public override void Load()
@@ -48,32 +48,28 @@ namespace FirstPlugin
             SynapseController.Server.Events.Player.PlayerLeaveEvent += OnLeave;
         }
 
-        //This Method is completely Optional and don't need to be even in the code but it is called when Synapse reloads all Configs
-        public override void ReloadConfigs()
-        {
-        }
-
         public void OnLeave(Synapse.Api.Events.SynapseEventArguments.PlayerJoinEventArgs ev)
         {
-            ev.Player.SendBroadcast(Config.broadcasTime,"A Player left the Server");
+            ev.Player.SendBroadcast(Config.broadcastTime, "A Player left the Server");
         }
     }
     
     public class MyPluginConfiguration : AbstractConfigSection
     {
         [Description("How long the Broadcast should be shown")]
-        public ushort broadcasTime = 5;
+        public ushort broadcastTime = 5;
     }
 }
 ```
 
-This Config field will be automatic be reloaded by Synapse so you don't have to worry needing to update this.
+The Config fields will be reloaded by Synapse so you don't have to worry needing to update this.
+
 # Translation
-Every Plugin can create a Translation file in which are all translation of the Plugin.
+Every plugin can create a translation file in which all translations for the plugin is stored.
 
-In Order to use it you have to create a `Dictionary<string,string>` and use `pluginClass.Translation.CreateTranslations(dictionary)`
+In order to utilze it you have to create a `Dictionary<string, string>` and use `PluginClass.Translation.CreateTranslations(dictionary)`
 
-After this you can get the Translation with `pluginClass.Translation.GetTranslation(key)`
+After this you can get the translation with `PluginClass.Translation.GetTranslation(key)`
 
 Example:
 ```csharp
@@ -94,7 +90,7 @@ namespace FirstPlugin
         )]
     public class PluginClass : AbstractPlugin
     {
-        [Synapse.Api.Config(section = "FirstPlugin")]
+        [Synapse.Api.Plugin.Config(section = "FirstPlugin")]
         public static MyPluginConfiguration Config; //It doesn't have to be static but it made it easier to access
 
         public override void Load()
@@ -109,14 +105,9 @@ namespace FirstPlugin
             this.Translation.CreateTranslations(trans);
         }
 
-        //This Method is completely Optional and don't need to be even in the code but it is called when Synapse reloads all Configs
-        public override void ReloadConfigs()
-        {
-        }
-
         public void OnLeave(Synapse.Api.Events.SynapseEventArguments.PlayerJoinEventArgs ev)
         {
-            ev.Player.SendBroadcast(Config.broadcasTime,this.Translation.GetTranslation("leavemessage"));
+            ev.Player.SendBroadcast(Config.broadcasTime, this.Translation.GetTranslation("leavemessage"));
         }
     }
     
@@ -128,6 +119,6 @@ namespace FirstPlugin
 }
 ```
 
-The Translation will be automatic be reloaded by Synapse so you don't have to worry needing to update this.
+The translations will be reloaded by Synapse so you don't have to worry needing to update this.
 
 # SYML File's

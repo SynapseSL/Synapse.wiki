@@ -1,5 +1,11 @@
 # SynapseCommand
-If you want to create a Command then you can do it simply by creating a new class which inherit from ISynapseCommand and has the Attribute CommandInformations. In the Method Execute can then put your code for your Command
+If you want to create a custom command, that's easy!
+
+You only need to create a new class in your project, let this Class inherit from `ISynapseCommand` and add the needed `CommandInformation` and you are done.
+
+**Synapse will do the rest :smile:**
+
+In the method `Execute()`, you can then use Synapse as normal.
 
 Example:
 ```csharp
@@ -7,13 +13,13 @@ using System.Linq;
 
 namespace CommandPlugin
 {
-    [CommandInformations(
-        Name = "hello", // The Main name and parameter for your command
+    [CommandInformation(
+        Name = "hello", // The main name and parameter for your command
         Aliases = new string[] {"helloworld"}, // Aliases you can use instead of main command
         Description = "A Hello World Command", // A Description for the Commad
-        Permission = "commandplugin.hello", // The Permission which the Player needs to execute the Command
-        Platforms = new[] {Platform.RemoteAdmin,Platform.ServerConsole}, // The Platforms the Command can be used
-        Usage = "just type hello or helloworld in the console!" // A Mesage how to use the Command
+        Permission = "commandplugin.hello", // The permission which the player needs to execute the Command
+        Platforms = new[] {Platform.RemoteAdmin,Platform.ServerConsole}, // The platforms the command can be used
+        Usage = "Just type hello or helloworld in the Console!" // A message how to use the command
         )]
     public class HelloWorldCommand : ISynapseCommand
     {
@@ -23,7 +29,7 @@ namespace CommandPlugin
 
             if (!context.Player.HasPermission("commandplugin.hello"))
             {
-                result.Message = "You dont have permission to execute this command!";
+                result.Message = "You don't have permission to execute this command!";
                 result.State = CommandResultState.NoPermission;
                 return result;
             }
@@ -36,5 +42,3 @@ namespace CommandPlugin
     }
 }
 ```
-
-if this class is in the same .dll than an PluginClass (a class which inherit from IPlugin or AbstractPlugin) then will be the Command added by Synapse automatic

@@ -1,8 +1,10 @@
 # Synapse Permission
-Synapse has an own Permission System which override the permission System of SCP:SL which means you have to set up the permission in order to have access to the RemoteAdmin.
+Synapse has an own permission system which overrides the permission system used by SCP: Secret Laboratory which means you need to set up the permissions, in order to have access to the RemoteAdmin.
 
 ## permission.syml 
-Everything will be defined in the permission.syml which will be created by Synapse on the first time the Server start in `~/Synapse/configs/server-{serverport}`. By default, the Server Section, an example Owner and User group will be generated
+Everything will be defined in the `permission.syml` which will be created by Synapse on the first boot of the Server in `~/Synapse/configs/server-{serverport}`. 
+
+By default, the Server Section, an example Owner and User group will be generated.
 ```yaml
 [Server]
 {
@@ -61,7 +63,7 @@ members:
 ```
 
 ## Permission Wildcard
-You can give a group all permissions by adding the Permission ```'*'```,```.*```.
+You can give a group every permission by adding the Permission ```'*'```,```.*```.
 
 If you want to add all Permissions for a specific plugin you can do this with ```pluginname.*```.
 
@@ -73,7 +75,7 @@ permissions:
 ```
 
 ## Vanilla Permissions
-Maybe you have noticed that you have no vanilla permission (except you use the wildcard), which you can change by adding the permission ```vanilla.*``` for all vanilla permissions or ```vanilla.permissionname```.(The Names of the permissions can you find [here](https://github.com/SynapseSL/Synapse/wiki/Resources#playerpermissions))
+Maybe you have noticed that you have no vanilla permissions (except you use the wildcard), which you can change by adding the permission ```vanilla.*``` for all vanilla permissions or ```vanilla.permissionname```. (The nodes of the permissions can you find [here](https://github.com/SynapseSL/Synapse/wiki/Resources#playerpermissions))
 
 Example:
 ```yaml
@@ -87,8 +89,8 @@ permissions:
 | :--: | :--: |
 | synapse.see.invisible | Allows a Player to see another Player which is in Invisible Mode |
 | synapse.permission.groups | Allows a Player to get all ServerGroups defined in the permission.syml |
-| synapse.permission.setgroup | Allows a Player to set the Group of other Players (warning: can be abused to get more permissions!) |
-| synapse.command.* | Permission for the Synapse Command you can read [here](https://github.com/SynapseSL/Synapse/wiki/Command-List) for more informations |
+| synapse.permission.setgroup | Allows a Player to set the Group of other Players (Warning: This can be abused to get more permissions, so be careful!) |
+| synapse.command.* | Permission for the Synapse Commands. You may read [here](https://github.com/SynapseSL/Synapse/wiki/Command-List) for more information |
 
 ## Password authentication
 Synapse does **not** support password authentication and it is recommended to disable it on your Server in the SCP:SL Configs to prevent bugs that may occur

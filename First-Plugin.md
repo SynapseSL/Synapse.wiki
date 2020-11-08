@@ -30,7 +30,8 @@ namespace FirstPlugin
             Logger.Get.Info("Hello World");
         }
 
-        //This Method is completely Optional and don't need to be even in the code but it is called when Synapse reloads all Configs
+        //This Method is completely optional and you may not need it.
+        //It's called whenever Synapse tries to reload all config files inside the system.
         public override void ReloadConfigs()
         {
         }
@@ -38,8 +39,9 @@ namespace FirstPlugin
 }
 ```
 
-The Method `Load` will be called by Synapse when your plugin gets loaded.(You can add an `Logger.Get.Info("Hello World");` to send a Hello World in the Server Console)
+The method `Load` will be called by Synapse when your plugin gets loaded. (You can add an `Logger.Get.Info("Hello World");` to send a "Hello World" to the ServerConsole)
 
-(Additional Informations for more advanced Developers: the Plugin Class also has the fields Information(gives you your own Plugininformation) and PluginDirectory(gives you a Directory in which you can create your own files).
+(Additional information for more advanced developers:
+The `AbstractPlugin` also has the fields for information (`PluginInformation`) and `PluginDirectory` (It gives your own working directory).
 
-Next-Step is to look into the [Events](https://github.com/SynapseSL/Synapse/wiki/Events)
+Next step is to look into the [Events](https://github.com/SynapseSL/Synapse/wiki/Events)

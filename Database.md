@@ -1,5 +1,5 @@
 ## Synapse Database
-Synapse embeds a small document relational single-file database called [LiteDB](https://www.litedb.org/) for you as a developer to access and use in your plugins. You can open and view your database using [LiteDB.Studio](https://github.com/mbdavid/LiteDB.Studio). It doesn't require any setup up to since the framework uses this database for it's internal **PlayerRepository**, although you can disable the database in the SYML Configuration
+Synapse embeds a small document relational single-file database called [LiteDB](https://www.litedb.org/) for you as a developer to access and use in your plugins. You can open and view your database using [LiteDB.Studio](https://github.com/mbdavid/LiteDB.Studio). It doesn't require any setup up to since the framework uses this database for it's internal **PlayerRepository**, although you can disable the database in the Synapse Configuration
 
 ### Create a Database Entity
 LiteDB uses [POCOs](https://en.wikipedia.org/wiki/Plain_old_CLR_object) as Entities. You have to implement the IDatabaseEntity Interface in order for your entity to be compatible with our API. An example entity could look like this:

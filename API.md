@@ -1,7 +1,7 @@
 # SynapseController
-The SynapseController is the main Object which contains almost the entire Synapse Api.
+The SynapseController is the main object which contains the entire Synapse API.
 
-It Contains 3 static Objects:
+It contains 3 static objects:
 * [Server](https://github.com/SynapseSL/Synapse/wiki/API#server)
 * [PluginLoader](https://github.com/SynapseSL/Synapse/wiki/API#pluginloader)
 * [CommandHandlers](https://github.com/SynapseSL/Synapse/wiki/API#handlers)
@@ -9,11 +9,11 @@ It Contains 3 static Objects:
 # Server
 Namespace: Synapse
 
-This Object contains the API to interact with many Features of Scp:SL.
+This object contains the API to interact with many features of SCP:Secret Laboratory.
 
-You can get it with `SynapseController.Server` or with `Server.Get`(the second is the same so it is just a shortcut)
+You can get it with `SynapseController.Server` or with `Server.Get`. (The refrence is the same, it's just a shortcut)
 
-The fields it contains
+Fields:
 * [Logger](https://github.com/SynapseSL/Synapse/wiki/API#logger)
 * [Map](https://github.com/SynapseSL/Synapse/wiki/API#map)
 * [Files](https://github.com/SynapseSL/Synapse/wiki/API#filelocations)
@@ -22,38 +22,38 @@ The fields it contains
 * [ItemManager](https://github.com/SynapseSL/Synapse/wiki/API#itemmanager)
 * [Configs](https://github.com/SynapseSL/Synapse/wiki/API#confighandler)
 * [PermissionHandler](https://github.com/SynapseSL/Synapse/wiki/API#permissionhandler)
-* Host => The Player Object of the Server
-* Port => The Port the Server is running on
+* Host => The player object of the Server
+* Port => The port the server is running on
 * Name => The ServerName
-* FF => FriendlyFire
-* Players => Gives you a List of all [Players](https://github.com/SynapseSL/Synapse/wiki/Player) on the Server
-* ServerConsole => Gives you the Server Console Object (Vanilla Objects not recommended to use)
-* GameConsole => Gives you the Game Console Object (Vanilla Objects not recommended to use)
+* FF => Is FriendlyFire enabled?
+* Players => Gives you a list of all [Players](https://github.com/SynapseSL/Synapse/wiki/Player) on the Server
+* ServerConsole => Gives you the ServerConsole Object **(Vanilla objects. Not recommended to use)**
+* GameConsole => Gives you the GameConsole Object **(Vanilla objects. Not recommended to use)**
 
-The Methods it contains
-* Reload() => Reloads all Synapse Features
-* `GetObjectsOf<TObject>`() => Gives you all Unity Objects of that type
-* `GetObjectOf<TObject>`() => Gives you the first Object of that type the Server can find
-* GetPlayers(Func<Player,bool>) => Gives you a list of [Players](https://github.com/SynapseSL/Synapse/wiki/Player) with special requirements(Example: GetPlayers(x => x.NickName == "Dimenzio") => Gives you all Players which name is Dimenzio)
-* GetPlayer(string) => Gives you the [Player](https://github.com/SynapseSL/Synapse/wiki/Player) with that userid/playerid/nickname
-* GetPlayer(int playerid) => Gives you the [Player](https://github.com/SynapseSL/Synapse/wiki/Player) with that playerid
+Methods:
+* `Reload()` => Reloads all Synapse configs and translations
+* `GetObjectsOf<TObject>`() => Gives you all Unity objects of that type
+* `GetObjectOf<TObject>`() => Gives you the first object of that type the Server can find
+* `GetPlayers(Func<Player,bool>)` => Gives you a list of [Players](https://github.com/SynapseSL/Synapse/wiki/Player) with special arguments (Example: `GetPlayers(x => x.NickName == "Dimenzio")` => Gives you all players whose name is Dimenzio)
+* `GetPlayer(string)` => Gives you a [Player](https://github.com/SynapseSL/Synapse/wiki/Player) with that UserId / PlayerId / Nickname
+* `GetPlayer(int playerid)` => Gives you a [Player](https://github.com/SynapseSL/Synapse/wiki/Player) with that PlayerId
 
 # Logger
 Namespace: Synapse.Api
 
-This Object contains Methods to send Messages in the Server Console
+This object contains methods to send messages in the ServerConsole
 
-You can get it with `SynapseController.Server.Logger` or with `Logger.Get`(the second is the same so it is just a shortcut)
+You can get it with `SynapseController.Server.Logger` or with `Logger.Get` (The refrence is the same, it's just a shortcut)
 
-* Info(string) => Sends an Information in the Console
-* Warn(string) => Sends an Warn in the Console
-* Error(string) => Sends an Error in the Console
-* Send(string,ConsoleColor) => Sends a Message with a defined color in the Console (Plugin name will not be added).
+* `Info(string)` => Sends a LogInfo to the Console
+* `Warn(string)` => Sends an LogWarn to the Console
+* `Error(string)` => Sends an LogError to the Console
+* `Send(string, ConsoleColor)` => Sends a message with a defined color to the Console (Plugin name will not be added).
 
 # Map
 Namespace: Synapse.Api
 
-You can get it with `SynapseController.Server.Map` or `Map.Get`(the second is the same so it is just a shortcut)
+You can get it with `SynapseController.Server.Map` or `Map.Get` (The refrence is the same, it's just a shortcut)
 
 This Object contains the fields:
 * [Nuke](https://github.com/SynapseSL/Synapse/wiki/API#nuke)
@@ -72,17 +72,17 @@ This Object contains the fields:
 * Seed => The current Map Seed
 
 This Methods contains it:
-* CreateDummy() => Creates a [Dummy](https://github.com/SynapseSL/Synapse/wiki/API#dummy) object
-* CreateWorkStation() => Creates a [Workstation](https://github.com/SynapseSL/Synapse/wiki/API#workstation) object
-* SendBroadcast() => Sends to all Players a Broadcast
-* AnnounceScpDeath() => Announces the Death of an scp
-* Cassie() => Sends an Cassie Message
-* GlitchedCassie() => Sends an glitchy Cassie message
+* `CreateDummy()` => Creates a [Dummy](https://github.com/SynapseSL/Synapse/wiki/API#dummy) object
+* `CreateWorkStation()` => Creates a [Workstation](https://github.com/SynapseSL/Synapse/wiki/API#workstation) object
+* `SendBroadcast()` => Sends to all Players a Broadcast
+* `AnnounceScpDeath()` => Announces the Death of an scp
+* `Cassie() `=> Sends an Cassie Message
+* `GlitchedCassie()` => Sends an glitchy Cassie message
 
 # Nuke
 Namespace: Synapse.Api
 
-You can get it with `SynapseController.Server.Map.Nuke` or `Map.Get.Nuke`(the second is the same so it is just a shortcut)
+You can get it with `SynapseController.Server.Map.Nuke` or `Map.Get.Nuke` (The refrence is the same, it's just a shortcut)
 
 This fields contains it:
 * WarheadController => Vanilla Object for the AlphaWarheadController
@@ -95,18 +95,18 @@ This fields contains it:
 * CanDetonate => If the Nuke can still detonate
 
 The methods it contains:
-* StartDetonation() => Stars the Detonation
-* CancelDetonation() => Cancel the Detonation
-* Detonate() => Detonated the Warhead
-* InstantPrepare() => Prepares the Nuke to detonate instant
-* Shake() => Shakes the screen of all Players
+* `StartDetonation()` => Stars the Detonation
+* `CancelDetonation()` => Cancel the Detonation
+* `Detonate()` => Detonated the Warhead
+* `InstantPrepare()` => Prepares the Nuke to detonate instant
+* `Shake()` => Shakes the screen of all Players
 
 # NukeInsidePanel
 Namespace: Synapse.Api(.Nuke)
 
-You can get it with `SynapseController.Server.Map.Nuke.InsidePanel` or `Map.Get.Nuke.InsidePanel`(the second is the same so it is just a shortcut)
+You can get it with `SynapseController.Server.Map.Nuke.InsidePanel` or `Map.Get.Nuke.InsidePanel` (The refrence is the same, it's just a shortcut)
 
-This Object should represent the AlphaWarhead Panel inside the Facility.
+This Object represents the AlphaWarheadPanel inside the Facility.
 
 The fields it contains:
 * Panel => The Vanilla object for the NukesitePanel
@@ -118,9 +118,9 @@ The fields it contains:
 # NukeOutsidePanel
 Namespace: Synapse.Api(.Nuke)
 
-You can get it with `SynapseController.Server.Map.Nuke.OutsidePanel` or `Map.Get.Nuke.OutsidePanel`(the second is the same so it is just a shortcut)
+You can get it with `SynapseController.Server.Map.Nuke.OutsidePanel` or `Map.Get.Nuke.OutsidePanel` (The refrence is the same, it's just a shortcut)
 
-This Object should represent the AlphaWarhead Panel outside the Facility.
+This Object represents the AlphaWarheadPanel outside the Facility.
 
 The fields it contains:
 * Panel => The Vanilla object for the OutsidePanel
@@ -129,12 +129,12 @@ The fields it contains:
 # Round
 Namespace: Synapse.Api
 
-You can get it with `SynapseController.Server.Map.Round` or `Map.Get.Round`(the second is the same so it is just a shortcut)
+You can get it with `SynapseController.Server.Map.Round` or `Map.Get.Round` (The refrence is the same, it's just a shortcut)
 
 The Fields it contains:
 * CurrentRound => The current Round played since the server started
-* LobbyLock => get/set the lobbylock
-* RoundLock => get/set the roundlock
+* LobbyLock => get/set the LobbyLock
+* RoundLock => get/set the RoundLock
 * EscapedDPersonnel => The Amount of D-Personnel's which escaped
 * EscapedScientist => The Amount of Scientist's which escaped
 * ScpKills => The Amount of Kills by Scp's
@@ -143,30 +143,30 @@ The Fields it contains:
 * RoundEnded => If the Round ended
 
 The Method it contains:
-* StartRound() => Starts the Round
-* EndRound() => Ends the Round
-* RestartRound() => Restarts the Round
-* DimScreens() => Make the Screens from all Players black
-* ShowRoundSummary() => Shows the winning screen
-* MtfRespawn() => Respawns a Mtf/Chaos
+* `StartRound()` => Starts the Round
+* `EndRound()` => Ends the Round
+* `RestartRound()` => Restarts the Round
+* `DimScreens()` => Make the Screens from all Players black
+* `ShowRoundSummary()` => Shows the winning screen
+* `MtfRespawn()` => Respawns a Mtf/Chaos
 
 # Decontamination
 Namespace: Synapse.Api
 
-You can get it with `SynapseController.Server.Map.Decontamination` or `Map.Get.Decontamination`(the second is the same so it is just a shortcut)
+You can get it with `SynapseController.Server.Map.Decontamination` or `Map.Get.Decontamination` (The refrence is the same, it's just a shortcut)
 
 The Fields it contains:
 * Controller => The Vanilla object which controls the decontamination 
 * DisableDecontamination => If the Decontamination should be disabled
-* IsDecontaminationInProgress => If the Decontamination is in Progress
+* IsDecontaminationInProgress => If the Decontamination is in progress
 
 The Methods it contains:
-* InstantStart() => Starts the Decontamination
+* `InstantStart()` => Starts the Decontamination
  
 # Scp914
 Namespace: Synapse.Api
 
-Currently a useless Object(Features will be added in the Future)
+**Currently not implemented (Features will be added in the Future)**
 
 # Tesla
 Namespace: Synapse.Api
@@ -174,28 +174,28 @@ Namespace: Synapse.Api
 This object represents a tesla gate on the Map.
 
 The fields it contains:
-* GameObject => The Gameobject of the tesla gate
+* GameObject => The GameObject of the tesla gate
 * Position => The Position of the gate
 * SizeOfTrigger => The Radius in which it will get activated when a player is in it
 
 The methods it contains:
-* Trigger() => Activates the gate
-* InstantTrigger() => Activates the gate instant like Scp-079
+* `Trigger()` => Activates the gate
+* `InstantTrigger()` => Activates the gate instant like Scp-079
 
 # Elevator
 Namespace: Synapse.Api
 
-This object represents a Lift on the Map.
+This object represents a lift on the Map.
 
 The fields it contains:
-* GameObject => The Gameobject of the lift
+* GameObject => The GameObject of the lift
 * Position => The Position of the Elevator
 * Status => the current Status of the Elevator
 * Locked => the state of being locked
 * MaxDistance => the max distance of the Elevator
 
 The methods it contains:
-* Use() => Activates the Elevator
+* `Use()` => Activates the Elevator
 
 # Door
 Namespace: Synapse.Api
@@ -203,9 +203,9 @@ Namespace: Synapse.Api
 This object represents a Door on the Map.
 
 The fields it contains:
-* GameObject => The gameobject of the door
+* GameObject => The GameObject of the door
 * Name => The name of the door
-* Position => the Position of the door.
+* Position => The Position of the door.
 * Open => The state of being open
 * Locked => The state of being locked
 * PermissionLevels => The Permissions required to open the door
@@ -214,7 +214,7 @@ The fields it contains:
 Namespace: Synapse.Api
 
 The fields it contains:
-* GameObject => The gameobject of the room
+* GameObject => The GameObject of the room
 * Position => The position of the room
 * RoomName => The name of the room
 * Zone => The zone the room is
@@ -224,7 +224,7 @@ The fields it contains:
 Namespace: Synapse.Api
 
 The fields it contains:
-* GameObject => The gameobject of the generator
+* GameObject => The GameObject of the generator
 * MainGenerator => If it is the MainGenerator
 * Name => The name of the Generator
 * Position => The position of the Generator
@@ -240,7 +240,7 @@ The fields it contains:
 Namespace: Synapse.Api
 
 The fields it contains:
-* GameObject => The gameobject of the workstation
+* GameObject => The GameObject of the workstation
 * Name => The name of the bench
 * Position => The Position of the bench
 * Scale => The Scale of the Workbench
@@ -252,15 +252,15 @@ The fields it contains:
 Namespace: Synapse.Api
 
 The fields it contains:
-* Gameobject => The gameobject of the ragdoll
+* Gameobject => The GameObject of the ragdoll
 * Name => The name of the Ragdoll
 * Position => The position of the Ragdoll
 * Scale => The Scale of the Ragdoll
-* Owner => The owner of the Ragdoll
+* Owner => The [Player](https://github.com/SynapseSL/Synapse/wiki/Player) of the Ragdoll
 * AllowRecall => If Scp-049 can revive it
 
 The methods it contains:
-* Destroy() => Destroys the Ragdoll
+* `Destroy()` => Destroys the Ragdoll
 
 # Dummy
 Namespace: Synapse.Api
@@ -277,9 +277,9 @@ The fields it contains:
 * BadgeColor => The BadgeColor of the Dummy
 
 The methods it contains:
-* Despawns() => Despawns the Dummy
-* Spawn() => Spawns the Dummy
-* Destroy() => Destroys the dummy
+* `Despawns()` => Despawns the Dummy
+* `Spawn()` => Spawns the Dummy
+* `Destroy()` => Destroys the dummy
 
 # FileLocations
 Namespae: Synapse
@@ -297,32 +297,32 @@ The fields it contains:
 * ConfigFile => The Config File
 
 The methods it contains:
-* Refresh() => Refresh all fields
-* GetTranslationFile() => Gives you the translation file
-* GetPluginDirectory => Gives you the Directory of an Plugin
+* `Refresh()` => Refreshes all fields
+* `GetTranslationFile()` => Gives you the translation file
+* `GetPluginDirectory()` => Gives you the Directory of an Plugin
 
 # ItemManager
 Namespace: Synapse.Api.Items
 
-You can get it with `SynapseController.Server.ItemManager` or `Server.Get.ItemManager`
+You can get it with `SynapseController.Server.ItemManager` or `Server.Get.ItemManager` (The refrence is the same, it's just a shortcut)
 
 The Methods it contains:
-* GetBaseType(int id) => Gives you the ItemType on which the item with the id is based on
-* GetName(int id) => Gives you the Name of the Item with that id
-* GetInfo(int id) => Gives you the `CustomItemInformations` object with which the item with that id was registered
-* RegisterCustomItem() => Register a new Custom item (for more informations read [here](https://github.com/SynapseSL/Synapse/wiki/Items))
-* IsIDRegistered(int id) => Gives you a boolean back which is set to true if the Id exitst (also it gives a true by all Vanilla Item ids)
+* `GetBaseType(int id)` => Gives you the ItemType on which the item with the id is based on
+* `GetName(int id)` => Gives you the Name of the Item with that id
+* `GetInfo(int id)` => Gives you the `CustomItemInformations` object with which the item with that id was registered
+* `RegisterCustomItem()` => Register a new Custom item (for more informations read [here](https://github.com/SynapseSL/Synapse/wiki/Items))
+* `IsIDRegistered(int id)` => Gives you a boolean back which is set to true if the Id exitst (also it gives a true by all Vanilla Item ids)
 
 # ConfigHandler
 Namespace: Synapse.Config
 
-This Object is used to interact with the config.syml. It's highly unlikely you will ever need this object (except for UpdateSection()) because Synapse Reloads you Config automatic(for more Informations read [here](https://github.com/SynapseSL/Synapse/wiki/Configs))
+This Object is used to interact with the config.syml. It's highly unlikely you will ever need this object (except for `UpdateSection()`) because Synapse Reloads you Config automatic(for more Informations read [here](https://github.com/SynapseSL/Synapse/wiki/Configs))
 
 The methods it conatins:
-* GetOrSetDefault<T>() => Gets the Cofig for the IConfigSection or create deafults if they not exists
-* GetOrSetDefault() => The same from above but don't need the Type(not recommended to use)
-* UpdateSection<T> => Writes the configs from the ConfigSection in the config.syml
-* Reload() => Reloads the config.syml
+* `GetOrSetDefault<T>()` => Gets the Cofig for the IConfigSection or create deafults if they not exists
+* `GetOrSetDefault()` => The same from above but don't need the Type(not recommended to use)
+* `UpdateSection<T>()` => Writes the configs from the ConfigSection in the config.syml
+* `Reload()` => Reloads the config.syml
 
 # PermissionHandler
 Namespace: Synapse.Permission
@@ -330,13 +330,14 @@ Namespace: Synapse.Permission
 This Object is used to interact with the Permission System of Synapse
 
 The methods it contains:
-* Reload() => Reloads the entire Permission System
-* AddServerGroup() => Creates a new ServerGroup inside the permission.syml
-* GetServerGroup() => Gives you the ServerGroup with that name
-* GetPlayerGroup() => Gives you the ServerGroup of that Player
-* GetDefaultGroup() => Gives you the default ServerGroup which all Players without a group gets
-* GetNorthwoodGroup() => Gives you the Northwood Group which Northwood staffs without a group gets(can be null)
-* AddPlayerToGroup() => adds a Player to the members of a ServerGroup in the permission.syml
+* `Reload()` => Reloads the entire Permission System
+* `AddServerGroup()` => Creates a new ServerGroup inside the permission.syml
+* `GetServerGroup()` => Gives you the ServerGroup with that name
+* `GetPlayerGroup()` => Gives you the ServerGroup of that Player
+* `GetDefaultGroup()` => Gives you the default ServerGroup which all Players without a group gets
+* `GetNorthwoodGroup()` => Gives you the Northwood Group which Northwood staffs without a group gets(can be null)
+* `AddPlayerToGroup()` => Adds a Player to the members of a ServerGroup in the permission.syml
+* `RemovePlayerGroup()` => Remove a Player from all Groups
 
 # PluginLoader
 Namespace: Synapse.Api.Plugin
@@ -344,7 +345,7 @@ Namespace: Synapse.Api.Plugin
 You can get it with `SynapseController.PluginLoader`.
 
 Fields:
-* Plugins => Gives you a List of PluginInformation about Plugins that are installed
+* Plugins => Gives you a List of `PluginInformation` about Plugins that are installed
 
 # Handlers
 Namespace; Synapse.Command
@@ -365,5 +366,5 @@ The fields it contains:
 * Commands => A List of all Commands
 
 The methods it contains:
-* TryGetCommand() => Gives you the Command with that name/alias
-* RegisterCommand => Register the Command in the CommandHandler (use it only if you dont want to use [ISynapseCommand](https://github.com/SynapseSL/Synapse/wiki/Commands))
+* `TryGetCommand()` => Gives you the Command with that name/alias
+* `RegisterCommand()` => Register the Command in the CommandHandler (use it only if you dont want to use [ISynapseCommand](https://github.com/SynapseSL/Synapse/wiki/Commands))

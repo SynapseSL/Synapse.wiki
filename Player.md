@@ -103,6 +103,9 @@ The following things are VanillaObjects and are not recommended to use except yo
 * ClassManager
 * Hub
 
+
+**Features we wish to implement (inside the wiki) soon:**
+
 # Jail
 # Scp106Controller
 # Scp079Controller

@@ -152,7 +152,7 @@ In order to achieve it that the client does it on its own they are 2 Ways which 
 6. Click on OK
 7. Start SCP:SL
 8. Join any Synapse Server
-9. Type `synccmd` 2 time in your Console
+9. Type `synccmd` 2 times in your Console
 10. Type `.keypress sync` in your Console.
 11. Type again `synccmd` in your Console.
 12. You´re done and can now have Fun with it!

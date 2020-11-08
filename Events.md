@@ -35,11 +35,6 @@ namespace FirstPlugin
             SynapseController.Server.Events.Player.PlayerLeaveEvent += OnLeave;
         }
 
-        //This Method is completely Optional and don't need to be even in the code but it is called when Synapse reloads all Configs
-        public override void ReloadConfigs()
-        {
-        }
-
         public void OnLeave(Synapse.Api.Events.SynapseEventArguments.PlayerJoinEventArgs ev)
         {
             Map.Get.SendBroadcast(5,"A Player left the Server");

@@ -4,10 +4,10 @@ The MapPoint object is a part of the Synapse Api and allows you the get any Posi
 It stores the relative Position to an Room so it is not possible to create a MapPoint in the void
 
 You can get an MapPoint with:
-* MapPoint.TryParse() => tries to parse an string to an MapPoint
-* MapPoint.Parse() => Parse an string to an MapPoint (can throw an Error)
-* new MapPoint(string) => Like MapPoint.Parse()
-* new MapPoint(Room,Vector3) => Creates a MapPoint which is Relative to the Room
+* `MapPoint.TryParse()` => tries to parse an string to an MapPoint
+* `MapPoint.Parse()` => Parse an string to an MapPoint (can throw an Error)
+* `new MapPoint(string)` => Like MapPoint.Parse()
+* `new MapPoint(Room,Vector3)` => Creates a MapPoint which is Relative to the Room
 
 It contains the fields:
 * Room => The Room which is used as base Position

@@ -1,7 +1,7 @@
 # SynapseItem
 Namespace: Synapse.Api.Items
 
-This is an object which represents an Item (on the Map or in the Inventory it can be both)
+This is an object which represents an Item (on the Map or in the Inventory, it can be both)
 
 The fields it contains:
 * ID => The ItemId of the Item
@@ -16,25 +16,25 @@ The fields it contains:
 * Position => The Position of the Item (when a Player holds it it is obviously the Player Position as well)
 
 The method it contains:
-* PickUp(Player) => Gives the Player this Item
-* Drop(Vector3) => Drops it at the Position
-* Drop() => Drops the Item by the ItemHolder(if it has no ItemHolder at the Position stored in Position)
-* Despawn() => Despawns the Item (you can Spawn it again with Drop())
-* Destroy() => Destroys the Item and remove it from the Map entire.
+* `PickUp(Player)` => Gives the Player this Item
+* `Drop(Vector3)` => Drops it at the Position
+* `Drop()` => Drops the Item by the ItemHolder(if it has no ItemHolder at the Position stored in Position)
+* `Despawn()` => Despawns the Item (you can Spawn it again with Drop())
+* `Destroy()` => Destroys the Item and remove it from the Map entire.
 
-# How to Spawn a new SynapseItem?
-It`s really easy to create a new SynapseItem by using it's constructor
+## How to Spawn a new SynapseItem?
+It`s really easy to create a new `SynapseItem` by using it's constructor
 
 Example:
 ```csharp
-new SynapseItem(ItemType.GunLogicer,10,0,0,0) // ItemType,Durability,Sight,Barrel,Other
+new SynapseItem(ItemType.GunLogicer, 10, 0, 0, 0) // ItemType, Durability, Sight, Barrel, Other
 
 //or you can use the Id of the Logicer which would be 24
 
-new SynapseItem(24,10,0,0,0)
+new SynapseItem(24, 10, 0, 0, 0)
 ```
 
-After this if you want to drop it you can use the Drop method
+After this if you want to drop on the map, you may use the `Drop()` method.
 ```csharp
 Vector 3 pos = ...;
 var item = new SynapseItem(ItemType.GunLogicer,10,0,0,0);
@@ -47,7 +47,7 @@ item.Position = ...;
 item.Drop();
 ```
 
-If you want to give the Item a Player you can use PickUp method
+If you want to give the item a player you may use `PickUp()` method.
 ```csharp
 Player player = ...;
 var item = new SynapseItem(ItemType.GunLogicer,10,0,0,0);
@@ -65,7 +65,7 @@ In order to create a Custom Item you have to register it first.
 
 You can do this through the ItemManager which you can get with `SynapseController.Server.ItemManager` or `Server.Get.ItemManager`.
 
-Create a `CustomItemInformations` object (Namespace: Synapse.Api.Items) and use the method `RegisterCustomItem` in the ItemManager with this.
+Create a `CustomItemInformations` object (Namespace: Synapse.Api.Items) and use the method `RegisterCustomItem()` in the ItemManager with this.
 
 Example:
 ```csharp
@@ -90,7 +90,7 @@ namespace FirstPlugin
         {
             var info = new Synapse.Api.Items.CustomItemInformations()
             {
-                BasedItemType = ItemType.GunUSP, //The ItemType which is it based on (implementing new models are not possible)
+                BasedItemType = ItemType.GunUSP, //The ItemType which is it based on (implementing new models is not possible)
                 ID = 100,                        //You can take all Values for the ID except for the ones which is already used by the vanilla Items (0-35)
                 Name = "CustomWeapon"            //The Name for your Item
             };
@@ -104,4 +104,4 @@ namespace FirstPlugin
 After this you can simply create the item with `new SynapseItem(yourid(in this case 100),0,0,0,0)`.
 If you want to find out if a SynapseItem is your new Item you can check it with item.ID.
 
-Note: It's recommended to register the Item in your Load Method of your PluginClass so that its early registered
+Note: It's recommended to register the Item in your `Load()` Method of your PluginClass so that its early registered
