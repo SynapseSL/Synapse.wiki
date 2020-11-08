@@ -1,3 +1,3 @@
-***Scp:SL Mod loader Synapse2***
+***SCP: Secret Laboratory | Synapse-Modloader***
 
-***created by SirRob,Helight and Dimenzio***
+***created by SirRoob, Helight and Dimenzio***
