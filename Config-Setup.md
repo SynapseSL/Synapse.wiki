@@ -1,5 +1,6 @@
 # Config.syml
-The Config.syml will be created by Synapse the first time you start it. In it are all main Configs for Synapse and Plugins. You can easily change the values by editing the files.
+The config.syml will be created by Synapse the first time you start it.
+This file contains all configs for Synapse and Plugin you may install. You can easily change the values by editing the file.
 
 Example Config:
 ```
