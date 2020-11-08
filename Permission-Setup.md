@@ -82,5 +82,13 @@ permissions:
 - vanilla.PlayersManagement
 ```
 
+## Synapse Permissions
+| Permission | Description |
+| :--: | :--: |
+| synapse.see.invisible | Allows a Player to see another Player which is in Invisible Mode |
+| synapse.permission.groups | Allows a Player to get all ServerGroups defined in the permission.syml |
+| synapse.permission.setgroup | Allows a Player to set the Group of other Players (warning: can be abused to get more permissions!) |
+| synapse.command.* | Permission for the Synapse Command you can read [here](https://github.com/SynapseSL/Synapse/wiki/Command-List) for more informations |
+
 ## Password authentication
 Synapse does **not** support password authentication and it is recommended to disable it on your Server in the SCP:SL Configs to prevent bugs that may occur
