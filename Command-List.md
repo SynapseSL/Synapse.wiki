@@ -11,6 +11,6 @@ There are 3 Different Types of Commands:
 | reload | synapse.command.reload | rl | ServerConsole, RemoteAdmin | Reloads everythin in Synapse(Permissions,Configs, etc.) |
 | giveitem | synapse.command.give | gi | RemoteAdmin,ServerConsole | Gives a Player an Item (you can define also size and give custom items with it) |
 | setclass | synapse.command.setclass | sc,class | RemoteAdmin,ServerConsole | Sets the Role of a Player (you can also set CustomRoles with id) |
-| mappoint | synapse.command.mappoint | getmappoint,mp | RemoteAdmin | Gives you your current location as MapPoint (useful for configs) |
+| mappoint | synapse.command.mappoint | getmappoint,mp | RemoteAdmin | Gives you the position you are looking at as MapPoint (useful for configs) |
 | permission | none | pm | RemoteAdmin,ServerConsole | A Command for Permissions. `permission me` needs no permisiion permission `permission groups` needs `synapse.permission.group`|
-| keypress | none | key | ClientConsole | A Command for a special Synapse Feature. Reade [here](https://github.com/SynapseSL/Synapse/wiki/KeyBind-System) more about it |
+| keypress | none | key | ClientConsole | A Command for a special Synapse Feature. Read [here](https://github.com/SynapseSL/Synapse/wiki/KeyBind-System) more about it |
