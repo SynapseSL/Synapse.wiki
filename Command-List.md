@@ -8,7 +8,7 @@ There are 3 Different Types of Commands:
 | :-: | :-: | :-: | :-: | :-: |
 | help | synapse.command.help | h | ClientConsole,RemoteAdmin,ServerConsole | Gives you a list of all Commands which you can execute int the same Console Type |
 | plugin | synapse.command.plugins | pl, plugins | ClientConsole, RemoteAdmin, ServerConsole | Gives you a List of all Plugins |
-| reload | synapse.command.reload | rl | GameConsole, RemoteAdmin | Reloads everythin in Synapse(Permissions,Configs, etc.) |
+| reload | synapse.command.reload | rl | ServerConsole, RemoteAdmin | Reloads everythin in Synapse(Permissions,Configs, etc.) |
 | giveitem | synapse.command.give | gi | RemoteAdmin,ServerConsole | Gives a Player an Item (you can define also size and give custom items with it) |
 | setclass | synapse.command.setclass | sc,class | RemoteAdmin,ServerConsole | Sets the Role of a Player (you can also set CustomRoles with id) |
 | mappoint | synapse.command.mappoint | getmappoint,mp | RemoteAdmin | Gives you your current location as MapPoint (useful for configs) |
