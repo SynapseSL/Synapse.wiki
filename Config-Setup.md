@@ -18,6 +18,7 @@ nameTracking: true
 requiredForFemur: 1
 chaosScpEnd: true
 scpTrigger096: false
+better268: false
 }
 ```
 
