@@ -1,4 +1,5 @@
 ## Upcoming release
 ```
-Synapse 2 : Read the Wiki
++ fixed Player.Size
++ fixed Jail.JailPlayer()
 ```
