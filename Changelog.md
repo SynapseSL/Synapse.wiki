@@ -1,5 +1,14 @@
 ## Upcoming release
 ```
++ SynapseItem.State
++ Player.WeaponManager
++ Player.Heal()
++ Door.Room
+
+* Room.RoomType now use a other Enum
+* fixed Player pickup ammo bug
+* fixed PlayerEscapeEvent
+* fixed Player.Hurt()
 ```
 
 ## V.2.0.1
