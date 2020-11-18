@@ -9,6 +9,7 @@ In the method `Execute()`, you can then use Synapse as normal.
 
 Example:
 ```csharp
+using Synapse.Command;
 using System.Linq;
 
 namespace CommandPlugin
