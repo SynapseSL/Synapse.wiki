@@ -4,6 +4,7 @@
 + Player.WeaponManager
 + Player.Heal()
 + Door.Room
++ ConfigInjector Support for property
 
 * Room.RoomType now use a other Enum
 * fixed Player pickup ammo bug
