@@ -3,6 +3,7 @@
 + Map.SpawnGrenade()
 + GrenadeType
 + Door.Status
++ Door.DoorType
 
 * Map.Explode() now uses GrenadeType
 ```
