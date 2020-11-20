@@ -1,4 +1,4 @@
-## Upcoming release
+## V.2.1.0
 ```
 + SynapseItem.State
 + Player.WeaponManager
