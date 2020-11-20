@@ -1,6 +1,8 @@
 ## Upcoming Release
 ```
 + Map.SpawnGrenade()
++ Map.GetDoor()
++ Map.GetRoom()
 + GrenadeType
 + Door.Status
 + Door.DoorType
