@@ -1,3 +1,12 @@
+## Upcoming Release
+```
++ Map.SpawnGrenade()
++ GrenadeType
++ Door.Status
+
+* Map.Explode() now uses GrenadeType
+```
+
 ## V.2.1.0
 ```
 + SynapseItem.State
