@@ -2,14 +2,18 @@
 ```
 + SynapseItem.State
 + Player.WeaponManager
++ Player.GrenadeManager
 + Player.Heal()
 + Door.Room
 + ConfigInjector Support for property
 
+* Improved Player.Room
 * Room.RoomType now use a other Enum
 * fixed Player pickup ammo bug
 * fixed PlayerEscapeEvent
 * fixed Player.Hurt()
+
+- Removed Lobby Room
 ```
 
 ## V.2.0.1
