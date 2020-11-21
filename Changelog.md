@@ -4,6 +4,7 @@
 + Map.GetDoor()
 + Map.GetRoom()
 + GrenadeType
++ DoorType
 + Door.Status
 + Door.DoorType
 + Player.DisplayInfo
