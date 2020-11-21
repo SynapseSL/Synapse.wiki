@@ -3,12 +3,19 @@
 + Map.SpawnGrenade()
 + Map.GetDoor()
 + Map.GetRoom()
++ Map.ActiveGenerators
++ Map.ForcedOvercharge
++ Generator.IsOvercharged
++ Generator.Overcharge()
 + GrenadeType
 + DoorType
 + Door.Status
 + Door.DoorType
 + Player.DisplayInfo
 
+
+* fixed help Command aliases
+* fixed Scp 079/106 Controller
 * Map.Explode() now uses GrenadeType
 ```
 
