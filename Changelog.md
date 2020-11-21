@@ -6,6 +6,7 @@
 + GrenadeType
 + Door.Status
 + Door.DoorType
++ Player.DisplayInfo
 
 * Map.Explode() now uses GrenadeType
 ```
