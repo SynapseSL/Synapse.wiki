@@ -12,8 +12,13 @@
 + Door.Status
 + Door.DoorType
 + Player.DisplayInfo
++ Dummy.Rotation
++ Dummy.RotateToPosition
++ 914.Recipes
++ 914.UpgradeItemID()
 
-
+* Scp914 now supports CustomItems (will destroy them by default)
+* fixed bug in Player.setCustomRole
 * fixed help Command aliases
 * fixed Scp 079/106 Controller
 * Map.Explode() now uses GrenadeType
