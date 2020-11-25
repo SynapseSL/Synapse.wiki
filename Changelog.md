@@ -19,7 +19,7 @@
 + Dummy.RotateToPosition
 + 914.Recipes
 + 914.UpgradeItemID()
-+ Player,StaminaUsage
++ Player.StaminaUsage
 
 * moved Patch for Setclass to player patches
 * fixed null Exception in 096 AddTarget(shoot) Event
