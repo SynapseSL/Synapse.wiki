@@ -1,5 +1,6 @@
 ## Upcoming Release
 ```
++ MapEvent Scp914Activate
 + Map.SpawnGrenade()
 + Map.GetDoor()
 + Map.GetRoom()
@@ -16,7 +17,11 @@
 + Dummy.RotateToPosition
 + 914.Recipes
 + 914.UpgradeItemID()
++ Player,StaminaUsage
 
+* moved Patch for Setclass to player patches
+* fixed null Exception in 096 AddTarget(shoot) Event
+* fixed bug that one Assembly can crash the entire plugin loader
 * Scp914 now supports CustomItems (will destroy them by default)
 * fixed bug in Player.setCustomRole
 * fixed help Command aliases
