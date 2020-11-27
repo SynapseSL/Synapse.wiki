@@ -4,6 +4,7 @@
 + PlayerEvent PlayerConnectWorkstation
 + PlayerEvent PlayerUnconnectWorkstation
 + PlayerEvent PlayerDropAmmo
++ AmmoType
 + Map.SpawnGrenade()
 + Map.GetDoor()
 + Map.GetRoom()
