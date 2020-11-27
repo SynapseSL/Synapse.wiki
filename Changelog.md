@@ -22,6 +22,7 @@
 + 914.UpgradeItemID()
 + Player.StaminaUsage
 
+* fixed FriendlyFire with CustomRoles
 * moved Patch for Setclass to player patches
 * fixed null Exception in 096 AddTarget(shoot) Event
 * fixed bug that one Assembly can crash the entire plugin loader
