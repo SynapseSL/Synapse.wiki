@@ -7,8 +7,10 @@
 + Map.SpawnGrenade()
 + Map.GetDoor()
 + Map.GetRoom()
-+ Map.ActiveGenerators
-+ Map.ForcedOvercharge
++ Map.HeavyController
+    - controller.ActiveGenerators
+    - controller.ForcedOvercharge
+    - controller.Overcharge()
 + Generator.IsOvercharged
 + Generator.Overcharge()
 + GrenadeType
