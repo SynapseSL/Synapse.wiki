@@ -1,6 +1,7 @@
 ## Upcoming Release
 ```
 + MapEvent Scp914Activate
++ PlayerEvent PlayerCuffTarget
 + PlayerEvent PlayerConnectWorkstation
 + PlayerEvent PlayerUnconnectWorkstation
 + PlayerEvent PlayerDropAmmo
@@ -25,6 +26,7 @@
 + 914.UpgradeItemID()
 + Player.StaminaUsage
 
+* ItemUseEvent will be invoked by almost all Interaction with an item now
 * fixed ScpTrigger096 Config
 * fixed FriendlyFire with CustomRoles
 * moved Patch for Setclass to player patches
