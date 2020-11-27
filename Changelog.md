@@ -1,5 +1,8 @@
 ## Upcoming Release
 ```
+```
+## V.2.2.0
+```
 + MapEvent Scp914Activate
 + PlayerEvent PlayerCuffTarget
 + PlayerEvent PlayerConnectWorkstation
