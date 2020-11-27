@@ -1,8 +1,9 @@
 ## Upcoming Release
 ```
 + MapEvent Scp914Activate
-+ PlayerEvent.PlayerConnectWorkstation
-+ PlayerEvent.PlayerUnconnectWorkstation
++ PlayerEvent PlayerConnectWorkstation
++ PlayerEvent PlayerUnconnectWorkstation
++ PlayerEvent PlayerDropAmmo
 + Map.SpawnGrenade()
 + Map.GetDoor()
 + Map.GetRoom()
