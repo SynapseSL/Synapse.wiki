@@ -1,5 +1,11 @@
 ## Upcoming Release
 ```
++ HeavyController.LightsOut()
++ RoleManager.GetRoleName()
++ Player.RoleName
++ Player.PlaceBlood()
+
+* fixed HeavyController.Overcharge(true)
 ```
 ## V.2.2.0
 ```
