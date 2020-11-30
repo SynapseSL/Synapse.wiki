@@ -7,6 +7,11 @@
 
 * fixed HeavyController.Overcharge(true)
 ```
+## V.2.2.1
+```
+* fixed 914 recipes on fine
+* fixed ff bug
+```
 ## V.2.2.0
 ```
 + MapEvent Scp914Activate
