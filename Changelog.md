@@ -1,11 +1,14 @@
 ## Upcoming Release
 ```
 + HeavyController.LightsOut()
++ PocketDimensionLeaveEventArgs.ExitPosition 
 + RoleManager.GetRoleName()
 + Player.RoleName
 + Player.PlaceBlood()
 
+* Improved Player.Room by using the Vanilla Room API
 * fixed HeavyController.Overcharge(true)
+* fixed ff bug between Chaos/DBoys
 ```
 ## V.2.2.1
 ```
