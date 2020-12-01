@@ -5,6 +5,7 @@
 + RoleManager.GetRoleName()
 + Player.RoleName
 + Player.PlaceBlood()
++ Server.Slots
 
 * Improved Player.Room by using the Vanilla Room API
 * fixed HeavyController.Overcharge(true)
