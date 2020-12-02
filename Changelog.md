@@ -10,6 +10,7 @@
 + RoleManager.GetRoleName()
 + Player.RoleName
 + Player.PlaceBlood()
++ BroadcastList.GetEnumerator()
 + Server.Slots
 
 * Generator.Overcharge now Unlocks the Generator
