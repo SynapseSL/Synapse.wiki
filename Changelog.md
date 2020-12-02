@@ -2,6 +2,7 @@
 ```
 + ScpEvent.Scp079
 + Scp079Event Recontain079
++ Recontain079Status Enum
 + HeavyController.LightsOut()
 + HeavyController.Is079Recontained
 + HeavyController.Recontain079()
