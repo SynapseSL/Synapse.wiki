@@ -1,12 +1,16 @@
 ## Upcoming Release
 ```
 + HeavyController.LightsOut()
++ HeavyController.Is079Recontained
++ HeavyController.Recontain079()
 + PocketDimensionLeaveEventArgs.ExitPosition 
 + RoleManager.GetRoleName()
 + Player.RoleName
 + Player.PlaceBlood()
 + Server.Slots
 
+* Generator.Overcharge now Unlocks the Generator
+* HeavyController.Overcharge improved
 * Improved Player.Room by using the Vanilla Room API
 * fixed HeavyController.Overcharge(true)
 * fixed ff bug between Chaos/DBoys
