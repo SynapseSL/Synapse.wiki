@@ -12,6 +12,7 @@
 + Player.PlaceBlood()
 + BroadcastList.GetEnumerator()
 + Server.Slots
++ Decontamination.Locked
 
 * Generator.Overcharge now Unlocks the Generator
 * HeavyController.Overcharge improved
