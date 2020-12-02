@@ -1,5 +1,7 @@
 ## Upcoming Release
 ```
++ ScpEvent.Scp079
++ Scp079Event Recontain079
 + HeavyController.LightsOut()
 + HeavyController.Is079Recontained
 + HeavyController.Recontain079()
