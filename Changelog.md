@@ -13,6 +13,7 @@
 + BroadcastList.GetEnumerator()
 + Server.Slots
 + Decontamination.Locked
++ Player.Zone
 
 * Generator.Overcharge now Unlocks the Generator
 * HeavyController.Overcharge improved
