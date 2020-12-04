@@ -14,7 +14,7 @@
 + Server.Slots
 + Decontamination.Locked
 + Player.Zone
-+ Scp106Controller.GoingViaThePortal
++ Scp106Controller.IsUsingPortal
 
 * Generator.Overcharge now Unlocks the Generator
 * HeavyController.Overcharge improved
