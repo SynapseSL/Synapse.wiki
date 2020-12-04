@@ -16,6 +16,7 @@
 + Player.Zone
 + Scp106Controller.IsUsingPortal
 
+* fixed CuffPlayerEvent
 * Generator.Overcharge now Unlocks the Generator
 * HeavyController.Overcharge improved
 * Improved Player.Room by using the Vanilla Room API
