@@ -1,8 +1,13 @@
 ## KeyBind System
 Synapse has a System which can find out which button a Player did press by binding the buttons to commands.
 So for Example when you want to say Synapse you pressed `i` your client have to send the command .keypress send 105.
-In order to achieve it that the client does it on its own they are 2 Ways which each player must do.
+In order to achieve it that the client does it on its own they are 3 Ways which each player must do.
 `Note: It is not necessary because most plugins does an alternative to the keypress like an command but that costs more time in game`
+
+## KeyPressInjector
+1. Download the KeyPressInjector.exe [here](https://github.com/SynapseSL/Synapse/releases)
+2. Execute the File
+3. You are done and can start the Game!
 
 ## Editing ClientFiles
 1. Open the Windows search and search `%appdata%`.
