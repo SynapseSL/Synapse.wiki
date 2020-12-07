@@ -1,6 +1,6 @@
 # Windows
 
-1. Download the latest Synapse.zip version from [Releases](https://github.com/SynapseSL/Synapse/releases)
+1. Download the latest Synapse2.zip version from [Releases](https://github.com/SynapseSL/Synapse/releases)
 2. Decompress the zip.
 3. Navigate to the AppData\Roaming Folder: `%appdata%`.
 4. Place the Synapse Folder from the Zip at the Root of your AppData Folder.
