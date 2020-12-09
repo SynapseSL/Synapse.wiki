@@ -10,6 +10,7 @@
 + RoleManager.GetRoleName()
 + Player.RoleName
 + Player.PlaceBlood()
++ Player.NetworkIdentity
 + BroadcastList.GetEnumerator()
 + Server.Slots
 + Decontamination.Locked
