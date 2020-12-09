@@ -12,11 +12,14 @@
 + Player.PlaceBlood()
 + Player.NetworkIdentity
 + BroadcastList.GetEnumerator()
++ RoundEvent TeamRespawnEvent
 + Server.Slots
 + Decontamination.Locked
 + Player.Zone
 + Scp106Controller.IsUsingPortal
 
+* fixed some null Exceptions in SynapseExtensions.GetPlayer()
+* Improved Round.MtfRespawn()
 * fixed CuffPlayerEvent
 * Generator.Overcharge now Unlocks the Generator
 * HeavyController.Overcharge improved
