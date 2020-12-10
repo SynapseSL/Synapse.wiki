@@ -3,6 +3,7 @@
 + ScpEvent.Scp079
 + Scp079Event Recontain079
 + PlayerEvent PlayerUseMicroEvent
++ PlayerEvent PlayerWalkOnSinkholeEvent
 + RoundEvent TeamRespawnEvent
 + Recontain079Status Enum
 + HeavyController.LightsOut()
