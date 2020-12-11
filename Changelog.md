@@ -20,6 +20,7 @@
 + Player.Zone
 + Scp106Controller.IsUsingPortal
 
+* fixed Scale bug
 * implement radio in PlayerItemUseEvent
 * fixed some null Exceptions in SynapseExtensions.GetPlayer()
 * Improved Round.MtfRespawn()
