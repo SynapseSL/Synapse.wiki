@@ -21,6 +21,7 @@
 + Scp106Controller.IsUsingPortal
 + SynapseItem.ItemCategory
 
+* RemoteKeyCard now also support Generators
 * moved RemoteKeycard into the patch
 * fixed Scale bug
 * implement KeyCard in PlayerItemUseEvent
