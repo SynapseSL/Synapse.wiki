@@ -19,8 +19,11 @@
 + Decontamination.Locked
 + Player.Zone
 + Scp106Controller.IsUsingPortal
++ SynapseItem.ItemCategory
 
+* moved RemoteKeycard into the patch
 * fixed Scale bug
+* implement KeyCard in PlayerItemUseEvent
 * implement radio in PlayerItemUseEvent
 * fixed some null Exceptions in SynapseExtensions.GetPlayer()
 * Improved Round.MtfRespawn()
