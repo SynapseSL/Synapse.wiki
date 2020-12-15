@@ -5,6 +5,7 @@
 + PlayerEvent PlayerUseMicroEvent
 + PlayerEvent PlayerWalkOnSinkholeEvent
 + RoundEvent TeamRespawnEvent
++ ScpEvent ScpAttackEvent
 + Recontain079Status Enum
 + HeavyController.LightsOut()
 + HeavyController.Is079Recontained
@@ -20,7 +21,12 @@
 + Player.Zone
 + Scp106Controller.IsUsingPortal
 + SynapseItem.ItemCategory
++ Server.Colors
++ 'Rainbow' color support in the permission.syml
++ Player.RealTeam
 
+* Invisible Players will no longer stop Scp-173
+* removed PlayerDamage null Excpetion
 * RemoteKeyCard now also support Generators
 * moved RemoteKeycard into the patch
 * fixed Scale bug
