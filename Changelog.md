@@ -6,15 +6,16 @@
 + PlayerEvent PlayerWalkOnSinkholeEvent
 + RoundEvent TeamRespawnEvent
 + ScpEvent ScpAttackEvent
++ PocketDimensionLeaveEventArgs.ExitPosition 
 + Recontain079Status Enum
 + HeavyController.LightsOut()
 + HeavyController.Is079Recontained
 + HeavyController.Recontain079()
-+ PocketDimensionLeaveEventArgs.ExitPosition 
 + RoleManager.GetRoleName()
 + Player.RoleName
 + Player.PlaceBlood()
 + Player.NetworkIdentity
++ Player.RealFraction
 + BroadcastList.GetEnumerator()
 + Server.Slots
 + Decontamination.Locked
@@ -23,7 +24,6 @@
 + SynapseItem.ItemCategory
 + Server.Colors
 + 'Rainbow' color support in the permission.syml
-+ Player.RealTeam
 
 * Invisible Players will no longer stop Scp-173
 * removed PlayerDamage null Excpetion
