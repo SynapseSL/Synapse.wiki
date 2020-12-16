@@ -6,10 +6,13 @@ This is an object which represents an Item (on the Map or in the Inventory, it c
 The fields it contains:
 * ID => The ItemId of the Item
 * ItemType => The Actually ItemType which is used
+* ItemCategory => The ItemCategory of the ItemType
 * IsCustomItem => If the Item is an custom Item
 * Name => The Name of the Item
+* State => The Current state of the Item
 * ItemHolder => The Player which holds the Item currently in his Inventory (is null if nobody has it)
 * Durabillity => The durabillity of the Item
+* Sight => The sight of the Item
 * Barrel => The barrel of the Item
 * Other => The third possible Attachement (like a flashlight on the weapon)
 * Scale => The Scale of the item
