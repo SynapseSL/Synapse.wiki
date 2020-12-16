@@ -20,7 +20,7 @@
 * **[First Steps](https://github.com/SynapseSL/Synapse/wiki/First-Plugin)**
 * **[API](https://github.com/SynapseSL/Synapse/wiki/API)**
 * **[Events](https://github.com/SynapseSL/Synapse/wiki/Events)**
-* **[Configs/Transltions](https://github.com/SynapseSL/Synapse/wiki/Configs)**
+* **[Configs/Translations](https://github.com/SynapseSL/Synapse/wiki/Configs)**
 * **[MapPoint](https://github.com/SynapseSL/Synapse/wiki/MapPoint)**
 * **[Items](https://github.com/SynapseSL/Synapse/wiki/Items)**
 * **[CustomRoles](https://github.com/SynapseSL/Synapse/wiki/CustomRoles)**
