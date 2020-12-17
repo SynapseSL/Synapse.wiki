@@ -25,6 +25,7 @@
 + Server.Colors
 + 'Rainbow' color support in the permission.syml
 
+* added StackTrace to every Exception
 * Invisible Players will no longer stop Scp-173
 * removed PlayerDamage null Excpetion
 * RemoteKeyCard now also support Generators
