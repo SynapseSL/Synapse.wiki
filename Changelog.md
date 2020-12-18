@@ -4,6 +4,7 @@
 + Scp079Event Recontain079
 + PlayerEvent PlayerUseMicroEvent
 + PlayerEvent PlayerWalkOnSinkholeEvent
++ PlayerEvent PlayerReportEvent
 + RoundEvent TeamRespawnEvent
 + ScpEvent ScpAttackEvent
 + PocketDimensionLeaveEventArgs.ExitPosition 
@@ -16,6 +17,7 @@
 + Player.PlaceBlood()
 + Player.NetworkIdentity
 + Player.RealFraction
++ Player.OpenReportWindow()
 + BroadcastList.GetEnumerator()
 + Server.Slots
 + Decontamination.Locked
