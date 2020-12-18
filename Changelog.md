@@ -26,6 +26,7 @@
 + SynapseItem.ItemCategory
 + Server.Colors
 + 'Rainbow' color support in the permission.syml
++ JoinWindow Config
 + Player.Scp096Controller
   - ShieldAmount
   - CurMaxShield
