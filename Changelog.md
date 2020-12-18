@@ -24,6 +24,17 @@
 + SynapseItem.ItemCategory
 + Server.Colors
 + 'Rainbow' color support in the permission.syml
++ Player.Scp096Controller
+  - ShieldAmount
+  - CurMaxShield
+  - EnrageTimeLeft
+  - RageState
+  - Targets
+  - CanAttack
+  - CanCharge
+  - AddTarget()
+  - RemoveTarget()
+  - ChargeDoor()
 
 * improved implementation of CustomRoles
 * added StackTrace to every Exception
