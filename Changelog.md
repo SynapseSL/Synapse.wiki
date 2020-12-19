@@ -1,8 +1,14 @@
 ## Upcoming Release
 ```
++ added Permission Check for Commands before they get executed
+
+* SynapseItem.pickup and iteminfo is now public
 * fixed HideRank get
 * fixed RainbowColor while Badge hidden
 * improved SiganturePatch
+* fixed some global permission bugs
+
+- Player.GlobalBadge
 ```
 ## V.2.3.0
 ```
