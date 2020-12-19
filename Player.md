@@ -2,36 +2,36 @@
 Namespace: Synapse.Api
 
 This object is used to interact with an Player and contains these things:
-* Kick() => Kicks the Player from the Server
-* Ban() => Bans the Player from the Server
-* ChangeRoleAtPosition() => Changes the Role of the Player without setting a new Position,giving items etc.
-* Kill() => Kills the Player
-* GiveTextHint() => Gives the Player a TextHint
-* SendConsoleMessage => Sends a Message in the Player Console
-* SendRAConsoleMessage => Sends a Message in the Remote Admin of the Player
-* GiveItem() => Gives the Player an Item
-* GiveEffect() => Gives the Player an effect
-* RaLogin() => Activates the RemoteAdmin of the Player
-* RaLogout() => Deactivates the RemoteAdmin of the Player
-* Heal() => Heals the Player
-* Hurt() => Gives the Player Damage
-* OpenReportWindow() => Opens the Report Window with a Message
-* SendToServer() => Sends the Player to an different Scp:SL Server that is running on a different port on the same pc
-* DimScreen() => Makes the Screen of the Player for the entire Round black
-* ShakeScreen() => Shakes the Screen of the Player
-* PlaceBlood() => Places blood for this Player
+* `Kick()` => Kicks the Player from the Server
+* `Ban()` => Bans the Player from the Server
+* `ChangeRoleAtPosition()` => Changes the Role of the Player without setting a new Position,giving items etc.
+* `Kill()` => Kills the Player
+* `GiveTextHint()` => Gives the Player a TextHint
+* `SendConsoleMessage()` => Sends a Message in the Player Console
+* `SendRAConsoleMessage()` => Sends a Message in the Remote Admin of the Player
+* `GiveItem()` => Gives the Player an Item
+* `GiveEffect()` => Gives the Player an effect
+* `RaLogin()` => Activates the RemoteAdmin of the Player
+* `RaLogout()` => Deactivates the RemoteAdmin of the Player
+* `Heal()` => Heals the Player
+* `Hurt()` => Gives the Player Damage
+* `OpenReportWindow()` => Opens the Report Window with a Message
+* `SendToServer()` => Sends the Player to an different Scp:SL Server that is running on a different port on the same pc
+* `DimScreen()` => Makes the Screen of the Player for the entire Round black
+* `ShakeScreen()` => Shakes the Screen of the Player
+* `PlaceBlood()` => Places blood for this Player
 * Jail => The [Jail object](https://github.com/SynapseSL/Synapse/wiki/Player#jail) of the Player
 * Scp106Controller => The [Scp106Controller](https://github.com/SynapseSL/Synapse/wiki/Player#scp106controller) of the Player
 * Scp079Controller => The [Scp079Controller](https://github.com/SynapseSL/Synapse/wiki/Player#scp079controller) of the Player
 * Scp096Controller => The [Scp096Controller](https://github.com/SynapseSL/Synapse/wiki/Player#scp096controller) of the Player
 * ActiveBroadcasts => The currently active [Broadcasts](https://github.com/SynapseSL/Synapse/wiki/Player#broadcast) of the Player in a [BroadcastList](https://github.com/SynapseSL/Synapse/wiki/Player#broadcastlist) ordered how they get displayed
 * Inventory => The [PlayerInventory](https://github.com/SynapseSL/Synapse/wiki/Player#playerinventory)
-* SendBroadcast() => Sends an [Broadcast](https://github.com/SynapseSL/Synapse/wiki/Player#broadcast) to the Player
+* `SendBroadcast()` => Sends an [Broadcast](https://github.com/SynapseSL/Synapse/wiki/Player#broadcast) to the Player
 * CustomRole => The Current CustomRole of the Player (is null when the Player is no CustomRole)
 * RoleID => The Current RoleId of the Player (you can also set the CustomRole of a Player with it)
 * RoleName => The name of the current role
 * SynapseGroup => The [SynapseGroup](https://github.com/SynapseSL/Synapse/wiki/Player#synapsegroup) of the Player
-* HasPermission() => if the Player has the Permissions
+* `HasPermission()` => if the Player has the Permissions
 * RefreshPermissions => Refresh the Permission of the Player
 * GlobalPerms => The global perms of the Player
 * GlobalRemoteAdmin => If the player has global acces to the Remote Admin
@@ -171,7 +171,7 @@ namespace Synapse.Api
 * CanAttack => If 096 cann go into the attack state
 * CanCharge => If 096 can fo into the charge state
 * `AddTarget()` => Adds a target to the list of 096
-* 'RemoveTarget()' => Removes a target from the list of 096
+* `RemoveTarget()' => Removes a target from the list of 096
 * `ChargeDoor()` => Activates the rage through the door animation
 
 # Broadcast
