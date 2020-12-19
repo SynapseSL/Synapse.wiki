@@ -175,4 +175,4 @@ Here are all Colors that can be used for [SynapseGroup](https://github.com/Synap
 | nickel |
 | rainbow |
 
-The color rainbow is a custom one and was orriginally created by [sirmeepington](https://github.com/sirmeepington) in his Smod2 [plugin](https://github.com/sirmeepington/RainbowTag)
+The color rainbow is a custom one and was originally created by [sirmeepington](https://github.com/sirmeepington) in his Smod2 [plugin](https://github.com/sirmeepington/RainbowTag)
