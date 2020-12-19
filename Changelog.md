@@ -4,6 +4,7 @@
 + Player.GlobalPerms
 + Player.GlobalRemoteAdmin
 
+* permissions of Commands that are empty will no longer be displayed
 * SynapseItem.pickup and iteminfo is now public
 * fixed HideRank get
 * fixed RainbowColor while Badge hidden
