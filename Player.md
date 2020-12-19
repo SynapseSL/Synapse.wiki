@@ -122,8 +122,58 @@ The following things are VanillaObjects and are not recommended to use except yo
 **Features we wish to implement (inside the wiki) soon:**
 
 # Jail
+Namespace: Synapse.Api
+
+* IsJailed => If the Player is jailed
+* Admin => The player that jailed the player
+* Role => The Role that the Player was before
+* Position => The Position where the Player was before
+* Items => The Items that are despawned while the player is jailed that he had before
+* Health => The Health he had before
+* `JailPlayer()` => Jails the player
+* `UnJailPlayer()` => Unjail the player
+
 # Scp106Controller
+namespace Synapse.Api
+
+* Is106 => If the player is 106
+* PortalPosition => The Position of his Portal
+* IsUsingPortal => If the player is currently using his portal
+* PocketPlayers => The Players he took into the Pocket
+* `UsePortal()` => Forces the player to go throug his portal
+* `DeletePortal()` => Deltes the portal of the Player
+* `CreatePortal()` => Creates a portal under Scp106
+* `CapturePlayer()` => Captrues a player as this Player 
+
 # Scp079Controller
+namespace Synapse.Api
+
+* Is079 => If the player is 079
+* Level => The current level of Scp079
+* Speaker => The current speaker Scp079 is using
+* Exp => The current exp that 079 has
+* Energy => The current energy that 079 has
+* MaxEnergy => The max Energy 079 can have
+* Camera => The current Camera 079 is using
+* `GiveExperience()` => Gives 079 Exp
+* `ForceLevel()` => forces 079 to a level
+* 'UnlockDoors' => Unlocks all doors 079 has locked
+
+# Scp096Controller
+namespace Synapse.Api
+
+* Is096 => If the player is 096
+* ShieldAmount => The Shield that 096 have
+* CurMaxShield => The Max Shield that 096 currently have
+* EnrageTimeLeft => The Enrage time that is left until 096 Calms down
+* RageState => The RageState of 096
+* Targets => Current targets of the player
+* CanAttack => If 096 cann go into the attack state
+* CanCharge => If 096 can fo into the charge state
+* `AddTarget()` => Adds a target to the list of 096
+* 'RemoveTarget()' => Removes a target from the list of 096
+* `ChargeDoor()` => Activates the rage through the door animation
+
 # Broadcast
 # BroadcastList
 # PlayerInventory
