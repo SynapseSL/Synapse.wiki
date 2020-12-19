@@ -1,6 +1,8 @@
 ## Upcoming Release
 ```
 + added Permission Check for Commands before they get executed
++ Player.GlobalPerms
++ Player.GlobalRemoteAdmin
 
 * SynapseItem.pickup and iteminfo is now public
 * fixed HideRank get
