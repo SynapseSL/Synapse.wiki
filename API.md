@@ -25,7 +25,9 @@ Fields:
 * Host => The player object of the Server
 * Port => The port the server is running on
 * Name => The ServerName
+* Slots => The amount of player that can join the Server
 * FF => Is FriendlyFire enabled?
+* Colors => All allowed colors for Player badge colors
 * Players => Gives you a list of all [Players](https://github.com/SynapseSL/Synapse/wiki/Player) on the Server
 * ServerConsole => Gives you the ServerConsole Object **(Vanilla objects. Not recommended to use)**
 * GameConsole => Gives you the GameConsole Object **(Vanilla objects. Not recommended to use)**
@@ -60,6 +62,7 @@ This Object contains the fields:
 * [Round](https://github.com/SynapseSL/Synapse/wiki/API#round)
 * [Decontamination](https://github.com/SynapseSL/Synapse/wiki/API#decontamination)
 * [Scp914](https://github.com/SynapseSL/Synapse/wiki/API#scp914)
+* [HeavyController](https://github.com/SynapseSL/Synapse/wiki/API#heavycontroller)
 * Teslas => A List of all [Tesla](https://github.com/SynapseSL/Synapse/wiki/API#tesla) objects on the Server
 * Elevators => A List of all [Elevator](https://github.com/SynapseSL/Synapse/wiki/API#elevator) objects on the Server
 * Doors => A List of all [Door](https://github.com/SynapseSL/Synapse/wiki/API#door) objects on the Server
@@ -69,15 +72,23 @@ This Object contains the fields:
 * Ragdolls => A List of all [Ragdoll](https://github.com/SynapseSL/Synapse/wiki/API#ragdoll) objects on the Server
 * Items => A List of all [SynapseItem](https://github.com/SynapseSL/Synapse/wiki/Items) objects on the Server.
 * IntercomText => The text which will be displayed in the intercom
+* RespawnPoint => The Position where all Roles should spawn
+* WalkSpeed => The WalkSpeed of Humans
+* SprintSpeed => The SprintSpeed of Humans
 * Seed => The current Map Seed
 
 This Methods contains it:
+* `GetRoom()` => Gives you a specific room
+* `GetDoor()`=> Gives you a specific door
 * `CreateDummy()` => Creates a [Dummy](https://github.com/SynapseSL/Synapse/wiki/API#dummy) object
 * `CreateWorkStation()` => Creates a [Workstation](https://github.com/SynapseSL/Synapse/wiki/API#workstation) object
+* `CreateRagdoll()` => Creates a [Ragdoll](https://github.com/SynapseSL/Synapse/wiki/API#ragdoll) object
 * `SendBroadcast()` => Sends to all Players a Broadcast
 * `AnnounceScpDeath()` => Announces the Death of an scp
 * `Cassie() `=> Sends an Cassie Message
 * `GlitchedCassie()` => Sends an glitchy Cassie message
+* `SpawnGrenade()` => Spawns a Grenade
+* `Explode()` => Spawns and explode a Grenade
 
 # Nuke
 Namespace: Synapse.Api
@@ -157,16 +168,56 @@ You can get it with `SynapseController.Server.Map.Decontamination` or `Map.Get.D
 
 The Fields it contains:
 * Controller => The Vanilla object which controls the decontamination 
-* DisableDecontamination => If the Decontamination should be disabled
+* Locked => If the Decontamination should be disabled
 * IsDecontaminationInProgress => If the Decontamination is in progress
 
 The Methods it contains:
 * `InstantStart()` => Starts the Decontamination
- 
+
+# HeavyController
+Namespace: Synapse.Api
+
+You can get it with `SynapseController.Server.Map.HeavyController` or `Map.Get.HeavyController` (The refrence is the same, it's just a shortcut) 
+
+The fields it contains:
+* ForcedOvercharge => If the overcharge was forced because all Scp's are death or a Plugin did it
+* ActiveGenerators => The Currently engaged Generators
+* Is079Recontained => If a Scp079 Recontainment procedure is over
+
+The methods it contains:
+* `Recontain079()` => starts the recontainment of SCP 079
+* `Overcharge()` => starts a overcharge
+* `LightsOut()` => disables all lights for a set time 
+
 # Scp914
 Namespace: Synapse.Api
 
-**Currently not implemented (Features will be added in the Future)**
+You can get it with `SynapseController.Server.Map.Scp914` or `Map.Get.Scp914` (The refrence is the same, it's just a shortcut)
+
+The fields it contains:
+* KnobState => Get / Set the current Knob state
+* GameObject => The gameobject of 914
+* IsActive => If 914 is active
+* Intake => The transform of the Intake
+* Output => The transfrom of the Output
+* Recipes => The [recipes](https://github.com/SynapseSL/Synapse/wiki/API#scp914recipe) of 914 (are empty while Plugins get loaded so use a delay if you use them in your load method)
+
+The methods it contains:
+`Activate()` => Activates Scp914
+`UpgradeItemID` => Gives you the id of the Item it should become with the current Recipes
+
+# Scp914Recipe
+Namespace: Synapse.Api
+
+This object contains informations about what an Item can become in 914
+
+The fields it contains:
+* itemID => The if of the Item which will be changed
+* rough => The Items it can become on rough
+* coarse => The Items it can become on coarse
+* oneToOne => The Items it can become on 1:1
+* fine => The Items it can become on fine
+* veryfine => The Items it can become on veryFine
 
 # Tesla
 Namespace: Synapse.Api
@@ -189,6 +240,7 @@ This object represents a lift on the Map.
 
 The fields it contains:
 * GameObject => The GameObject of the lift
+* Name => The name of the Elevator
 * Position => The Position of the Elevator
 * Status => the current Status of the Elevator
 * Locked => the state of being locked
@@ -208,7 +260,9 @@ The fields it contains:
 * Position => The Position of the door.
 * Open => The state of being open
 * Locked => The state of being locked
+* Room => The Room of the door
 * PermissionLevels => The Permissions required to open the door
+* DoorType => The type of the door
 
 # Room
 Namespace: Synapse.Api
@@ -235,6 +289,10 @@ The fields it contains:
 * RemainingPowerUp => The Remaining power
 * Room => The Room the Generator is in
 * TabletEjectionPoint => The Position where teh tablet should get ejected
+* IsOvercharged => If the Generator is overcharged
+
+The methods it contains:
+* `Overcharge()` => Overcharge the Generator
 
 # WorkStation
 Namespace: Synapse.Api
@@ -271,12 +329,14 @@ The fields it contains:
 * Role => The Role
 * Name => The nickname of the Dummy
 * Position => The Position of the Dummy
+* Rotation => The Rotation of the Dummy
 * Scale => The Scale of the Dummy
 * HeldItem => The Item which the Dummy helds
 * BadgeName => The BadgeName of the Dummy
 * BadgeColor => The BadgeColor of the Dummy
 
 The methods it contains:
+* `RotateToPosition()` => Rotates the dummy to a specific location
 * `Despawns()` => Despawns the Dummy
 * `Spawn()` => Spawns the Dummy
 * `Destroy()` => Destroys the dummy
