@@ -146,3 +146,33 @@ Here are all Vanilla RemoteAdmin Commands which are not implemented in the graph
 | Sudo {command} | Rcon | Sends a command as ServerConsole |
 | Contact | /// | Gives you the Contact Email |
 | Version | /// | Gives you the Server Version |
+
+# Colors
+Here are all Colors that can be used for [SynapseGroup](https://github.com/SynapseSL/Synapse/wiki/Permission-Setup)
+| Color |
+| :-: |
+| silver |
+| pink |
+| deep_pink |
+| magenta |
+| tomato |
+| crimson |
+| carmine |
+| red |
+| brown |
+| army_green |
+| green |
+| light_green |
+| emerald |
+| orange |
+| yellow |
+| lime |
+| pumpkin |
+| blue_green |
+| aqua |
+| cyan |
+| mint |
+| nickel |
+| rainbow |
+
+The color rainbow is a custom one and was orriginally created by [sirmeepington](https://github.com/sirmeepington) in his Smod2 [plugin](https://github.com/sirmeepington/RainbowTag)
