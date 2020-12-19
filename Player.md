@@ -118,9 +118,6 @@ The following things are VanillaObjects and are not recommended to use except yo
 * ClassManager
 * Hub
 
-
-**Features we wish to implement (inside the wiki) soon:**
-
 # Jail
 Namespace: Synapse.Api
 
@@ -173,6 +170,12 @@ namespace Synapse.Api
 * `AddTarget()` => Adds a target to the list of 096
 * `RemoveTarget()' => Removes a target from the list of 096
 * `ChargeDoor()` => Activates the rage through the door animation
+
+
+
+**Features we wish to implement (inside the wiki) soon:**
+
+
 
 # Broadcast
 # BroadcastList
