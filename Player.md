@@ -13,30 +13,38 @@ This object is used to interact with an Player and contains these things:
 * GiveEffect() => Gives the Player an effect
 * RaLogin() => Activates the RemoteAdmin of the Player
 * RaLogout() => Deactivates the RemoteAdmin of the Player
+* Heal() => Heals the Player
 * Hurt() => Gives the Player Damage
+* OpenReportWindow() => Opens the Report Window with a Message
 * SendToServer() => Sends the Player to an different Scp:SL Server that is running on a different port on the same pc
 * DimScreen() => Makes the Screen of the Player for the entire Round black
 * ShakeScreen() => Shakes the Screen of the Player
+* PlaceBlood() => Places blood for this Player
 * Jail => The [Jail object](https://github.com/SynapseSL/Synapse/wiki/Player#jail) of the Player
 * Scp106Controller => The [Scp106Controller](https://github.com/SynapseSL/Synapse/wiki/Player#scp106controller) of the Player
 * Scp079Controller => The [Scp079Controller](https://github.com/SynapseSL/Synapse/wiki/Player#scp079controller) of the Player
+* Scp096Controller => The [Scp096Controller](https://github.com/SynapseSL/Synapse/wiki/Player#scp096controller) of the Player
 * ActiveBroadcasts => The currently active [Broadcasts](https://github.com/SynapseSL/Synapse/wiki/Player#broadcast) of the Player in a [BroadcastList](https://github.com/SynapseSL/Synapse/wiki/Player#broadcastlist) ordered how they get displayed
 * Inventory => The [PlayerInventory](https://github.com/SynapseSL/Synapse/wiki/Player#playerinventory)
 * SendBroadcast() => Sends an [Broadcast](https://github.com/SynapseSL/Synapse/wiki/Player#broadcast) to the Player
 * CustomRole => The Current CustomRole of the Player (is null when the Player is no CustomRole)
 * RoleID => The Current RoleId of the Player (you can also set the CustomRole of a Player with it)
+* RoleName => The name of the current role
 * SynapseGroup => The [SynapseGroup](https://github.com/SynapseSL/Synapse/wiki/Player#synapsegroup) of the Player
 * HasPermission() => if the Player has the Permissions
 * RefreshPermissions => Refresh the Permission of the Player
-* GlobalBadge => The GlobalBadge of the Player
+* GlobalPerms => The global perms of the Player
+* GlobalRemoteAdmin => If the player has global acces to the Remote Admin
 * DisplayName => The Name which is displayed in game
-* PlayeID => The Playerid of the Player
+* DisplayInfo => A extra Text between player name and badge that can display extra informations
+* PlayerID => The Playerid of the Player
 * UserID => The Userid of the Player
 * SecondUserID => The SecondUserid of the Player (Northwood staff often has a @steam an @northwood userid)
 * Noclip => if Noclip for the Player is active
 * OverWatch => if the Player is in overwatch
 * Bypass => if the Player can bypass everything
 * GodMod => if GodMode is active
+* Invisible => if the Player is invisible
 * Position => The Position of the Player
 * Rotation => The Rotation of the Player
 * DeathPosition => The last Position where the Players died
@@ -47,6 +55,7 @@ This object is used to interact with an Player and contains these things:
 * ArtificialHealth => The artificial health the Player has
 * MaxArtificialHealth => The Max artificial have a player can get
 * Stamina => How much Stamina the Player has (0-100)
+* StaminaUsage => The Amount of Stamina that a player use
 * RoleType => The current RoleType of the Player (does not change the RoleID if the Players CustomRole is not null)
 * Room => The current Room the Player is in
 * MapPoint => The current Position of the Player as MapPoint
@@ -74,8 +83,9 @@ This object is used to interact with an Player and contains these things:
 * Ping => The ping of the Player
 * NickName => The NickName of the Player
 * Team => The Team the Player is in
-* RealTeam => The Team the Player is in (also checks if the Player has a CUstomRole and when he have gives you the Team of the CustomRole)
+* RealTeam => The Team the Player is in (also checks if the Player has a CustomRole and when he have gives you the Team of the CustomRole)
 * Fraction => The Fraction of the Player
+* RealFraction => Gives you the Fraction of the player based on RealTeam
 * ItemInHand => The Current Item in the Hand of the Player
 * Connection => The NetworkConnection of the Player
 * IpAdress => The IpAdress of the Player
@@ -84,6 +94,11 @@ This object is used to interact with an Player and contains these things:
 * CameraReference => The CameraReference of the Player
 
 The following things are VanillaObjects and are not recommended to use except you know what you are doing
+* NetworkIdentity
+* GameConsoleTransmission
+* GrenadeManager
+* LocalCurrentRoomEffects
+* WeaponManager
 * AmmoBox
 * HintDisplay
 * SearchCoordinator
