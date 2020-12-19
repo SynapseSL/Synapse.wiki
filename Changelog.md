@@ -1,5 +1,10 @@
 ## Upcoming Release
 ```
++ SynapseItem.GameObject
+
+* fixed HideRank get
+* fixed RainbowColor while Badge hidden
+* improved SiganturePatch
 ```
 ## V.2.3.0
 ```
