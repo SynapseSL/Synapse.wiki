@@ -154,7 +154,7 @@ namespace Synapse.Api
 * Camera => The current Camera 079 is using
 * `GiveExperience()` => Gives 079 Exp
 * `ForceLevel()` => forces 079 to a level
-* 'UnlockDoors' => Unlocks all doors 079 has locked
+* `UnlockDoors` => Unlocks all doors 079 has locked
 
 # Scp096Controller
 namespace Synapse.Api
@@ -168,7 +168,7 @@ namespace Synapse.Api
 * CanAttack => If 096 cann go into the attack state
 * CanCharge => If 096 can fo into the charge state
 * `AddTarget()` => Adds a target to the list of 096
-* `RemoveTarget()' => Removes a target from the list of 096
+* `RemoveTarget()` => Removes a target from the list of 096
 * `ChargeDoor()` => Activates the rage through the door animation
 
 
