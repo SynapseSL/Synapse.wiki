@@ -28,13 +28,6 @@ namespace CommandPlugin
         {
             var result = new CommandResult();
 
-            if (!context.Player.HasPermission("commandplugin.hello"))
-            {
-                result.Message = "You don't have permission to execute this command!";
-                result.State = CommandResultState.NoPermission;
-                return result;
-            }
-
             result.Message = "Hello World";
             result.State = CommandResultState.Ok;
 
