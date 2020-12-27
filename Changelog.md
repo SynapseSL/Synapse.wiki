@@ -1,16 +1,23 @@
 ## Upcoming Release
 ```
 + added Permission Check for Commands before they get executed
++ added default translation message for no permissions
 + Player.GlobalPerms
 + Player.GlobalRemoteAdmin
++ Scp096Controller.Is096
++ PlayerSetClassEventArgs.IsEscaping
++ PlayerSetClassEventArgs.Position
++ PlayerSetClassEventArgs.Rotation
 
+* fixed HeavyController.Is079Recontained
+* improved PlayerSetClass Patch
 * permissions of Commands that are empty will no longer be displayed
 * SynapseItem.pickup and iteminfo is now public
 * fixed HideRank get
 * fixed RainbowColor while Badge hidden
-* improved SiganturePatch
 * fixed some global permission bugs
 
+- removed SignaturePatch
 - Player.GlobalBadge
 ```
 
