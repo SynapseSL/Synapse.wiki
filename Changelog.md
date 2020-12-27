@@ -13,6 +13,24 @@
 
 - Player.GlobalBadge
 ```
+
+## V.2.3.3
+```
+* fixed that 106 can't go through doors
+* fixed that 096 can't rage through doors
+* fixed some other bugs related to the Anti Cheat
+```
+
+## V.2.3.2
+```
+* fixed SCP 2536
+```
+
+## V.2.3.1
+```
+* Changed default plugin load-priority to 0 
+```
+
 ## V.2.3.0
 ```
 + ScpEvent.Scp079
