@@ -14,7 +14,7 @@ It contains the fields:
 * RelativePosition => The Relative Position the Position is away from the Room
 * Position => Gives you the RealPosition of the MapPoint on the current Map.
 
-You can get the string from a MapPoint with `mapPoint.ToString()` or create it yourself with this layout: `Roomnae:x:y:z` Example: `HCZ_Room3ar:-1,792:1,330017:-0,004005589`
+You can get the string from a MapPoint with `mapPoint.ToString()` or create it yourself with this layout: `Roomname:x:y:z` Example: `HCZ_Room3ar:-1,792:1,330017:-0,004005589`
 
 # SerializedMapPoint
 If you want for some Reason to have a MapPoint which you can configure in the `config.syml` you can use the SerializedMapPoint Object in your [IConfigSection](https://github.com/SynapseSL/Synapse/wiki/Configs).
