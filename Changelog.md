@@ -7,8 +7,8 @@
 + Player.GlobalPerms
 + Player.RemoteAdminAccess
 + Player.GlobalRemoteAdmin
-+ Player.AddDisplayInfo
-+ Player.RemoveDisplayInfo
++ Player.AddDisplayInfo()
++ Player.RemoveDisplayInfo()
 + Scp096Controller.Is096
 + Map.PlaceBlood()
 + PlayerSetClassEventArgs.IsEscaping
