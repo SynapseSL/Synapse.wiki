@@ -5,6 +5,7 @@
 * [PlayerPermissions](https://github.com/SynapseSL/Synapse/wiki/Resources#playerpermissions)
 * [Vanilla Commands](https://github.com/SynapseSL/Synapse/wiki/Resources#vanilla-commands)
 * [Badge Colors](https://github.com/SynapseSL/Synapse/wiki/Resources#badge-colors)
+* [Custom Roles](https://github.com/SynapseSL/Synapse/wiki/Resources#custom-roles)
 * [Custom Items](https://github.com/SynapseSL/Synapse/wiki/Resources#custom-items)
 
 # Roles
@@ -178,6 +179,14 @@ Here are all Colors that can be used for [SynapseGroup](https://github.com/Synap
 | rainbow |
 
 The color rainbow is a custom one and was originally created by [sirmeepington](https://github.com/sirmeepington) in his Smod2 [plugin](https://github.com/sirmeepington/RainbowTag)
+
+# Custom Roles
+Here are some custom roles created by plugins
+| RoleID | RoleName | Plugin |
+| :----: | :------: | :----: |
+| 35 | Scp035 | [Scp035](https://github.com/SynapseSL/Scp035) |
+| 56 | Scp056 | [Scp056](https://github.com/SynapseSL/Scp056) |
+| 79 | Scp079Robot | [Scp079Rework](https://github.com/SynapseSL/Scp079Rework) |
 
 # Custom Items
 Here are some custom items created by plugins
