@@ -5,6 +5,7 @@
 * [PlayerPermissions](https://github.com/SynapseSL/Synapse/wiki/Resources#playerpermissions)
 * [Vanilla Commands](https://github.com/SynapseSL/Synapse/wiki/Resources#vanilla-commands)
 * [Badge Colors](https://github.com/SynapseSL/Synapse/wiki/Resources#badge-colors)
+* [Custom Items](https://github.com/SynapseSL/Synapse/wiki/Resources#custom-items)
 
 # Roles
 | RoleID | Role Name | Health | [Team](https://github.com/moelrobi/Synapse/wiki/Resources#teams) |
@@ -177,3 +178,52 @@ Here are all Colors that can be used for [SynapseGroup](https://github.com/Synap
 | rainbow |
 
 The color rainbow is a custom one and was originally created by [sirmeepington](https://github.com/sirmeepington) in his Smod2 [plugin](https://github.com/sirmeepington/RainbowTag)
+
+# Custom Items
+Here are some custom items created by plugins
+
+| ItemID | ItemName | Plugin |
+| :----: | :------: | :----: |
+| 50 | Tranquilizer | [MoreWeapons](https://github.com/SynapseSL/MoreWeapons/) |
+| 51 | GrenadeLauncher | [MoreWeapons](https://github.com/SynapseSL/MoreWeapons/) |
+| 52 | ShotGun | [MoreWeapons](https://github.com/SynapseSL/MoreWeapons/) |
+| 53 | Sniper | [MoreWeapons](https://github.com/SynapseSL/MoreWeapons/) |
+| 54 | Scp-127 | [MoreWeapons](https://github.com/SynapseSL/MoreWeapons/) |
+| 55 | XLMedkit | [MoreWeapons](https://github.com/SynapseSL/MoreWeapons/) |
+| 56 | Scp1499 | [MoreWeapons](https://github.com/SynapseSL/MoreWeapons/) |
+| 100 | Scp035-Item-KeycardJanitor | [Scp035](https://github.com/SynapseSL/Scp035)
+| 101 | Scp035-Item-KeycardScientist | [Scp035](https://github.com/SynapseSL/Scp035)
+| 102 | Scp035-Item-KeycardScientistMajor | [Scp035](https://github.com/SynapseSL/Scp035)
+| 103 | Scp035-Item-KeycardScientistMajor | [Scp035](https://github.com/SynapseSL/Scp035)
+| 104 | Scp035-Item-KeycardGuard | [Scp035](https://github.com/SynapseSL/Scp035)
+| 105 | Scp035-Item-KeycardSeniorGuard | [Scp035](https://github.com/SynapseSL/Scp035)
+| 106 | Scp035-Item-KeycardContainmentEngineer | [Scp035](https://github.com/SynapseSL/Scp035)
+| 107 | Scp035-Item-KeycardNTFLieutenant | [Scp035](https://github.com/SynapseSL/Scp035)
+| 108 | Scp035-Item-KeycardNTFCommander | [Scp035](https://github.com/SynapseSL/Scp035)
+| 109 | Scp035-Item-KeycardFacilityManager | [Scp035](https://github.com/SynapseSL/Scp035)
+| 110 | Scp035-Item-KeycardChaosInsurgency | [Scp035](https://github.com/SynapseSL/Scp035)
+| 111 | Scp035-Item-KeycardO5 | [Scp035](https://github.com/SynapseSL/Scp035)
+| 112 | Scp035-Item-Radio | [Scp035](https://github.com/SynapseSL/Scp035)
+| 113 | Scp035-Item-GunCOM15 | [Scp035](https://github.com/SynapseSL/Scp035)
+| 114 | Scp035-Item-Medkit | [Scp035](https://github.com/SynapseSL/Scp035)
+| 115 | Scp035-Item-Flashlight | [Scp035](https://github.com/SynapseSL/Scp035)
+| 116 | Scp035-Item-MicroHID | [Scp035](https://github.com/SynapseSL/Scp035)
+| 117 | Scp035-Item-SCP500 | [Scp035](https://github.com/SynapseSL/Scp035)
+| 118 | Scp035-Item-SCP207 | [Scp035](https://github.com/SynapseSL/Scp035)
+| 119 | Scp035-Item-WeaponManagerTablet | [Scp035](https://github.com/SynapseSL/Scp035)
+| 120 | Scp035-Item-GunE11SR | [Scp035](https://github.com/SynapseSL/Scp035)
+| 121 | Scp035-Item-GunProject90 | [Scp035](https://github.com/SynapseSL/Scp035)
+| 122 | Scp035-Item-Ammo556 | [Scp035](https://github.com/SynapseSL/Scp035)
+| 123 | Scp035-Item-GunMP7 | [Scp035](https://github.com/SynapseSL/Scp035)
+| 124 | Scp035-Item-GunLogicer | [Scp035](https://github.com/SynapseSL/Scp035)
+| 125 | Scp035-Item-GrenadeFrag | [Scp035](https://github.com/SynapseSL/Scp035)
+| 126 | Scp035-Item-GrenadeFlash | [Scp035](https://github.com/SynapseSL/Scp035)
+| 127 | Scp035-Item-Disarmer | [Scp035](https://github.com/SynapseSL/Scp035)
+| 128 | Scp035-Item-Ammo762 | [Scp035](https://github.com/SynapseSL/Scp035)
+| 129 | Scp035-Item-Ammo9mm | [Scp035](https://github.com/SynapseSL/Scp035)
+| 130 | Scp035-Item-GunUSP | [Scp035](https://github.com/SynapseSL/Scp035)
+| 131 | Scp035-Item-SCP018 | [Scp035](https://github.com/SynapseSL/Scp035)
+| 132 | Scp035-Item-SCP268 | [Scp035](https://github.com/SynapseSL/Scp035)
+| 133 | Scp035-Item-Adrenaline | [Scp035](https://github.com/SynapseSL/Scp035)
+| 134 | Scp035-Item-Painkillers | [Scp035](https://github.com/SynapseSL/Scp035)
+| 135 | Scp035-Item-Coin | [Scp035](https://github.com/SynapseSL/Scp035)
