@@ -4,6 +4,7 @@
 * [Items](https://github.com/SynapseSL/Synapse/wiki/Resources#items)
 * [PlayerPermissions](https://github.com/SynapseSL/Synapse/wiki/Resources#playerpermissions)
 * [Vanilla Commands](https://github.com/SynapseSL/Synapse/wiki/Resources#vanilla-commands)
+* [Badge Colors](https://github.com/SynapseSL/Synapse/wiki/Resources#colors)
 
 # Roles
 | RoleID | Role Name | Health | [Team](https://github.com/moelrobi/Synapse/wiki/Resources#teams) |
@@ -147,7 +148,7 @@ Here are all Vanilla RemoteAdmin Commands which are not implemented in the graph
 | Contact | /// | Gives you the Contact Email |
 | Version | /// | Gives you the Server Version |
 
-# Colors
+# Badge Colors
 Here are all Colors that can be used for [SynapseGroup](https://github.com/SynapseSL/Synapse/wiki/Permission-Setup)
 | Color |
 | :-: |
