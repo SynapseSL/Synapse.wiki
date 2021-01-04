@@ -1,5 +1,6 @@
 ## Upcoming Release
 ```
++ added default Plugin load Message
 + added CantRage096 config
 + added Permission Check for Commands before they get executed
 + added default translation message for no permissions
