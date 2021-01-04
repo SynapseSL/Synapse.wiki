@@ -1,12 +1,14 @@
 ## Upcoming Release
 ```
-+ added default Plugin load Message
-+ added CantRage096 config
-+ added Permission Check for Commands before they get executed
-+ added default translation message for no permissions
++ default Plugin load Message
++ CantRage096 config
++ Permission Check for Commands before they get executed
++ default translation message for no permissions
 + Player.GlobalPerms
 + Player.RemoteAdminAccess
 + Player.GlobalRemoteAdmin
++ Player.AddDisplayInfo
++ Player.RemoveDisplayInfo
 + Scp096Controller.Is096
 + Map.PlaceBlood()
 + PlayerSetClassEventArgs.IsEscaping
