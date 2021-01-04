@@ -4,7 +4,7 @@
 * [Items](https://github.com/SynapseSL/Synapse/wiki/Resources#items)
 * [PlayerPermissions](https://github.com/SynapseSL/Synapse/wiki/Resources#playerpermissions)
 * [Vanilla Commands](https://github.com/SynapseSL/Synapse/wiki/Resources#vanilla-commands)
-* [Badge Colors](https://github.com/SynapseSL/Synapse/wiki/Resources#colors)
+* [Badge Colors](https://github.com/SynapseSL/Synapse/wiki/Resources#badge-colors)
 
 # Roles
 | RoleID | Role Name | Health | [Team](https://github.com/moelrobi/Synapse/wiki/Resources#teams) |
