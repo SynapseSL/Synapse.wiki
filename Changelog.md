@@ -4,8 +4,10 @@
 + added Permission Check for Commands before they get executed
 + added default translation message for no permissions
 + Player.GlobalPerms
++ Player.RemoteAdminAccess
 + Player.GlobalRemoteAdmin
 + Scp096Controller.Is096
++ Map.PlaceBlood()
 + PlayerSetClassEventArgs.IsEscaping
 + PlayerSetClassEventArgs.Position
 + PlayerSetClassEventArgs.Rotation
