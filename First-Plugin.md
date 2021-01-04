@@ -28,6 +28,7 @@ namespace FirstPlugin
         public override void Load()
         {
             Logger.Get.Info("Hello World");
+            base.Load() //This will send a Message in the Console that the plugin is loaded
         }
 
         //This Method is completely optional and you may not need it.
