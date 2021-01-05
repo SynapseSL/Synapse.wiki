@@ -9,12 +9,15 @@
 + Player.GlobalRemoteAdmin
 + Player.AddDisplayInfo()
 + Player.RemoveDisplayInfo()
++ Player.Scp173Controller
++ Scp173Controller.IgnoredPlayers
 + Scp096Controller.Is096
 + Map.PlaceBlood()
 + PlayerSetClassEventArgs.IsEscaping
 + PlayerSetClassEventArgs.Position
 + PlayerSetClassEventArgs.Rotation
 
+* fixed client/remote console command event
 * fixed HeavyController.Is079Recontained
 * improved PlayerSetClass Patch
 * permissions of Commands that are empty will no longer be displayed
