@@ -20,6 +20,8 @@
 + PlayerSetClassEventArgs.IsEscaping
 + PlayerSetClassEventArgs.Position
 + PlayerSetClassEventArgs.Rotation
++ Door.DoorPermissions
++ SynapseExtensions.GetDoor(this DoorVariant door)
 
 * fixed attacker bug of method Player.Hurt()
 * some fixes in death event
@@ -34,6 +36,12 @@
 
 - removed SignaturePatch
 - Player.GlobalBadge
+- Door.Open
+- Door.Locked
+- Door.Room
+- Door.PermissionLevels
+- Door.Status
+- SynapseExtension.GetDoor(this Door door)
 ```
 
 ## V.2.3.3
