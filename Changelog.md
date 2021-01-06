@@ -1,5 +1,7 @@
 ## Upcoming Release
 ```
++ PlayerDamageEventArgs.Allow
++ PlayerUseMicroEventArgs.Energy
 + default Plugin load Message
 + CantRage096 config
 + Permission Check for Commands before they get executed
@@ -10,13 +12,17 @@
 + Player.AddDisplayInfo()
 + Player.RemoveDisplayInfo()
 + Player.Scp173Controller
++ Player.MicroHID
 + Scp173Controller.IgnoredPlayers
++ Scp173Controller.ConfrontingPlayers
 + Scp096Controller.Is096
 + Map.PlaceBlood()
 + PlayerSetClassEventArgs.IsEscaping
 + PlayerSetClassEventArgs.Position
 + PlayerSetClassEventArgs.Rotation
 
+* fixed attacker bug of method Player.Hurt()
+* some fixes in death event
 * fixed client/remote console command event
 * fixed HeavyController.Is079Recontained
 * improved PlayerSetClass Patch
