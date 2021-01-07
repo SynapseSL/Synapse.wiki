@@ -1,5 +1,12 @@
 ## Upcoming Release
 ```
++ Door.IsBreakable
++ Door.IsOpen
++ Door.TryBreakDoor()
+
+* update DoorType Enum
+* Logger accepts now any object
+* fixed many bugs related to the new Door api
 ```
 ## V.2.4.0
 ```
