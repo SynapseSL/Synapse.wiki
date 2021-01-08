@@ -3,7 +3,7 @@
 ```
 ## V.2.4.2
 ```
-+ server.Prefabs
++ Server.Prefabs
 + Map.SpawnDoorVariant()
 + Door.Rotation
 + Door.setPosition
