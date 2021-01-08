@@ -1,6 +1,18 @@
 ## Upcoming Release
 ```
 ```
+## V.2.4.2
+```
++ server.Prefabs
++ Map.SpawnDoorVariant()
++ Door.Rotation
++ Door.setPosition
++ Auto builder for Pull Request (GitHub only)
+
+* Update to Game Version 10.2.1
+* improved PlayerDeathPatch
+```
+
 ## V.2.4.1
 ```
 + Door.IsBreakable
