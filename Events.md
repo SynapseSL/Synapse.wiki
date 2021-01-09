@@ -35,7 +35,7 @@ namespace FirstPlugin
             SynapseController.Server.Events.Player.PlayerLeaveEvent += OnLeave;
         }
 
-        public void OnLeave(Synapse.Api.Events.SynapseEventArguments.PlayerJoinEventArgs ev)
+        public void OnLeave(Synapse.Api.Events.SynapseEventArguments.PlayerLeaveEventArgs ev)
         {
             Map.Get.SendBroadcast(5,"A Player left the Server");
         }
