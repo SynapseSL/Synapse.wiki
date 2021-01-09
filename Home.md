@@ -8,6 +8,7 @@
 # Hosting Guides
 * **Setup**
     * **[Windows](https://github.com/SynapseSL/Synapse/wiki/Windows-Setup)**
+    * **[Windows video](https://www.youtube.com/watch?v=n7KbrKVttFs)**
     * **[Linux](https://github.com/SynapseSL/Synapse/wiki/Linux-Setup)**
 * **[Configs](https://github.com/SynapseSL/Synapse/wiki/Config-Setup)**
 * **[Commands](https://github.com/SynapseSL/Synapse/wiki/Command-List)**
