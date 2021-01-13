@@ -18,6 +18,7 @@
 * **[KeyBind System](https://github.com/SynapseSL/Synapse/wiki/KeyBind-System)**
 
 # Developer Guides
+* **[Example Plugin](https://github.com/SynapseSL/Example-Plugin)**
 * **[First Steps](https://github.com/SynapseSL/Synapse/wiki/First-Plugin)**
 * **[API](https://github.com/SynapseSL/Synapse/wiki/API)**
 * **[Events](https://github.com/SynapseSL/Synapse/wiki/Events)**
