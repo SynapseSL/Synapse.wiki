@@ -8,6 +8,7 @@
 # Hosting Guides
 * **Setup**
     * **[Windows](https://github.com/SynapseSL/Synapse/wiki/Windows-Setup)**
+    * **[Windows video](https://www.youtube.com/watch?v=n7KbrKVttFs)**
     * **[Linux](https://github.com/SynapseSL/Synapse/wiki/Linux-Setup)**
 * **[Configs](https://github.com/SynapseSL/Synapse/wiki/Config-Setup)**
 * **[Commands](https://github.com/SynapseSL/Synapse/wiki/Command-List)**
@@ -17,6 +18,7 @@
 * **[KeyBind System](https://github.com/SynapseSL/Synapse/wiki/KeyBind-System)**
 
 # Developer Guides
+* **[Example Plugin](https://github.com/SynapseSL/Example-Plugin)**
 * **[First Steps](https://github.com/SynapseSL/Synapse/wiki/First-Plugin)**
 * **[API](https://github.com/SynapseSL/Synapse/wiki/API)**
 * **[Events](https://github.com/SynapseSL/Synapse/wiki/Events)**
