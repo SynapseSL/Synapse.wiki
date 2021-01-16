@@ -1,5 +1,9 @@
 ## Upcoming Release
 ```
++ Synapse Translation
+
+* fixed Scp079 recontain bug
+* fixed Scp0492 spawn bug
 ```
 ## V.2.4.2
 ```
