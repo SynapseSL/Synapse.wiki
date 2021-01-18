@@ -184,6 +184,7 @@ The color rainbow is a custom one and was originally created by [sirmeepington](
 Here are some custom roles created by plugins
 | RoleID | RoleName | Plugin |
 | :----: | :------: | :----: |
+| 30 | SerpentsHand | [SerpentsHand](https://github.com/SynapseSL/SerpentsHand)
 | 35 | Scp035 | [Scp035](https://github.com/SynapseSL/Scp035) |
 | 56 | Scp056 | [Scp056](https://github.com/SynapseSL/Scp056) |
 | 79 | Scp079Robot | [Scp079Rework](https://github.com/SynapseSL/Scp079Rework) |
