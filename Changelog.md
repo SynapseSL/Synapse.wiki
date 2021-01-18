@@ -1,7 +1,13 @@
 ## Upcoming Release
 ```
 + Synapse Translation
++ Room.LightsOut
++ Room.SetLightIntensity
++ Elevator.ElevatorType
++ Elevator.ToString()
++ Map.GetElevator()
 
+* fixed Elevator.Name
 * fixed Scp079 recontain bug
 * fixed Scp0492 spawn bug
 ```
