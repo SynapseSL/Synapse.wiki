@@ -3,6 +3,8 @@
 + Synapse Translation
 + Room.LightsOut
 + Room.SetLightIntensity
++ Room.Doors
++ Door.Rooms
 + Elevator.ElevatorType
 + Elevator.ToString()
 + Map.GetElevator()
