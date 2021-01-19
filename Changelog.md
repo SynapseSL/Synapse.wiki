@@ -12,6 +12,7 @@
 + Map.GetElevator()
 + Update Event
 
+* PlayerLeave Event is now invoked before the player is dead
 * moved spawn methods from Map to each class
 * changed IRole.GetEscapeRole to integere
 * fixed Elevator.Name
