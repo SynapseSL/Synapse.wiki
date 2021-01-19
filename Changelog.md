@@ -17,6 +17,8 @@
 * fixed Elevator.Name
 * fixed Scp079 recontain bug
 * fixed Scp0492 spawn bug
+
+- Door.IsOpen
 ```
 ## V.2.4.2
 ```
