@@ -171,13 +171,54 @@ namespace Synapse.Api
 * `RemoveTarget()` => Removes a target from the list of 096
 * `ChargeDoor()` => Activates the rage through the door animation
 
-
-
-**Features we wish to implement (inside the wiki) soon:**
-
-
-
 # Broadcast
+namespace: Synapse.Api
+
+It represents a broadcast that can even change his message while it's displayed
+
+* DisplayTime => The time when the the broadcast starts to display the player
+* Message => The message that is displayed
+* Time => The entrie Time that the broadcast should be displayed
+* `StartBc()` => starts the broadcast (not recommended using since Synapse does it for you)
+* `Refresh()` => sends the broadcast to the player again with the current values (not recommended using since Synapse does it for you)
+* `EndBc()` => ends the broadcast immediately
+
 # BroadcastList
+namespace: Synapse.Api
+
+It is a list of all currently queued broadcasts of a player
+
+* `Add()` => adds a broadcast to the queue
+* `Remove()` => removes a broadcast from the queue
+* `Clear()` => removes all broadcasts from the queue
+* `GetEnumerator()` => gives you all broadcasts as Enumerator
+
 # PlayerInventory
+namespace: Synapse.Api.Items
+
+* [index] => gives you the item with that index of the Inventory of the player
+* Items => gives you a List of all items in the player inventory
+* `AddItem()` => gives the player an item
+* `RemoveItem()` => removes an item from the player inventory
+* `Clear()` => removes all items from the player inventory
+* `Drop()` => drops a specific item
+* `DropAll()` => drops all items
+
 # SynapseGroup
+namespace: Synapse.Permission
+
+this object contains all information about the permissions, badge and others that is handled by the synapse permission system
+
+* Default => if this group is assigned to everyone by default
+* Northwood => if this group is assigned to all NW staffs by default
+* RemoteAdmin => if the group has remote admin access
+* Badge => the badge name of the group
+* Color => the badge color of the group
+* Cover => if the badge is displayed over global badges like patreon
+* Hidden => if the badge is hidden by default
+* KickPower => the kick power of the group
+* RequiredKickPower => the KickPower that is needed in order to kick players of this group
+* Permissions => a list of all permissions the group has
+* Members => a list of all members in the group (userid)
+* `HasPermission()` => if the group has permission
+* `GetVanillaPermissionValue()` => gives the vanilla permissions the group have as ulong
