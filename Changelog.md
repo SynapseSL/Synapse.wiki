@@ -5,10 +5,15 @@
 + Room.SetLightIntensity
 + Room.Doors
 + Door.Rooms
++ Door.Open
++ Door.Locked
 + Elevator.ElevatorType
 + Elevator.ToString()
 + Map.GetElevator()
++ Update Event
 
+* moved spawn methods from Map to each class
+* changed IRole.GetEscapeRole to integere
 * fixed Elevator.Name
 * fixed Scp079 recontain bug
 * fixed Scp0492 spawn bug
