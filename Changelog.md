@@ -11,6 +11,7 @@
 + Elevator.ToString()
 + Map.GetElevator()
 + Update Event
++ Player.ExecuteCommand()
 
 * PlayerLeave Event is now invoked before the player is dead
 * moved spawn methods from Map to each class
