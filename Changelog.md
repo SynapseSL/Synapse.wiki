@@ -12,13 +12,15 @@
 + Map.GetElevator()
 + Update Event
 + Player.ExecuteCommand()
++ ScpTrigger173 config
 
 * PlayerLeave Event is now invoked before the player is dead
 * moved spawn methods from Map to each class
-* changed IRole.GetEscapeRole to integere
+* changed IRole.GetEscapeRole to integer
 * fixed Elevator.Name
 * fixed Scp079 recontain bug
 * fixed Scp0492 spawn bug
+* fixed Scp096 Attack Event
 
 - Door.IsOpen
 ```
