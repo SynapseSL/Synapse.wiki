@@ -23,6 +23,7 @@
 * fixed Scp096 Attack Event
 
 - Door.IsOpen
+- TriggerTeslaEventArgs.HurtRange
 ```
 ## V.2.4.2
 ```
