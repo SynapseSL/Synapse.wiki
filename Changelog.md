@@ -13,6 +13,8 @@
 + Update Event
 + Player.ExecuteCommand()
 + ScpTrigger173 config
++ Server.OfflineBanID()
++ Server.OfflineBanIP()
 
 * PlayerLeave Event is now invoked before the player is dead
 * moved spawn methods from Map to each class
