@@ -1,6 +1,7 @@
 ## Upcoming Release
 ```
 + Synapse Translation
++ SynapseTeam API
 + Room.LightsOut
 + Room.SetLightIntensity
 + Room.Doors
@@ -15,6 +16,8 @@
 + ScpTrigger173 config
 + Server.OfflineBanID()
 + Server.OfflineBanIP()
++ TeamRespawnEventArgs.TeamID
++ Synapse respawn command
 
 * PlayerLeave Event is now invoked before the player is dead
 * moved spawn methods from Map to each class
@@ -23,6 +26,8 @@
 * fixed Scp079 recontain bug
 * fixed Scp0492 spawn bug
 * fixed Scp096 Attack Event
+* fixed Map.TriggerTeslaEvent
+* fixed bug that tesla is activating while being invisible
 
 - Door.IsOpen
 - TriggerTeslaEventArgs.HurtRange
