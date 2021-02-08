@@ -1,5 +1,8 @@
 ## Upcoming Release
 ```
+```
+## V.2.5.0
+```
 + Synapse Translation
 + SynapseTeam API
 + Room.LightsOut
