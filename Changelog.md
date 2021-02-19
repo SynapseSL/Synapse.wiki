@@ -1,6 +1,18 @@
 ## Upcoming Release
 ```
 ```
+## V.2.5.1
+```
++ Dummy.Player
++ Player.IsDummy
++ Map.Dummies
++ Ragdoll.CreateRagdoll()
++ PermissionHandler.Groups
+
+* Player.Cuffer now returns Host if he is forced cuffed
+* fixed Nuke.Detonate()
+* Dummys have now all different Player ids
+```
 ## V.2.5.0
 ```
 + Synapse Translation
