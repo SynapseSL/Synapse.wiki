@@ -1,6 +1,8 @@
 ## Upcoming Release
 ```
+* prefere non shared config
 ```
+
 ## V.2.5.1
 ```
 + Dummy.Player
@@ -13,6 +15,7 @@
 * fixed Nuke.Detonate()
 * Dummys have now all different Player ids
 ```
+
 ## V.2.5.0
 ```
 + Synapse Translation
