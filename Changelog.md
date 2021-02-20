@@ -1,6 +1,15 @@
 ## Upcoming Release
 ```
-* prefere non shared config
++ Scp173PlacerScript.TurnedPlayers
++ CantLookAt173 Config in config.syml
+
+* fixed Player null exception in Player leave event
+* fixed Respawn command description
+* fixed many bugs in special situations with CustomRoles and CustomTeams
+* If SCP-173 can see invisible players and someone is Invisible he will be turned so that he doesn't stop the movement of SCP-173
+* shared config/translation/permission is prefered
+
+- SynapseExtensions.CanNotHurtByScp() is now Obsolete
 ```
 
 ## V.2.5.1
