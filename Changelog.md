@@ -3,6 +3,7 @@
 + Scp173PlacerScript.TurnedPlayers
 + CantLookAt173 Config in config.syml
 
+* fixed Round.NextRespawn
 * fixed Player null exception in Player leave event
 * fixed Respawn command description
 * fixed many bugs in special situations with CustomRoles and CustomTeams
