@@ -1,5 +1,8 @@
 ## Upcoming Release
 ```
+```
+## V.2.5.2
+```
 + Scp173PlacerScript.TurnedPlayers
 + CantLookAt173 Config in config.syml
 
