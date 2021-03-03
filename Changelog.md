@@ -1,6 +1,16 @@
 ## Upcoming Release
 ```
 ```
+
+# V.2.5.3
+```
++ SerializedVector3
+
+* Update to Game Version 10.2.2
+* fixed permission null excpetion
+* fixed player leave event null exception
+```
+
 ## V.2.5.2
 ```
 + Scp173PlacerScript.TurnedPlayers
