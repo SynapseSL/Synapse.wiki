@@ -1,3 +1,5 @@
+Klick mich mal
+
 # SynapseController
 The SynapseController is the main object which contains the entire Synapse API.
 
